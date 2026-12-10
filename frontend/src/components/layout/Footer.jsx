@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import PemkabLogos from "./PemkabLogos";
 
 export default function Footer() {
   return (
@@ -11,6 +12,9 @@ export default function Footer() {
             </div>
             <span className="font-extrabold tracking-tight bg-gradient-to-r from-violet-300 via-blue-300 to-teal-300 bg-clip-text text-transparent">AKSINYATA</span>
           </div>
+          <a href="https://tangerangkab.go.id" target="_blank" rel="noreferrer" className="inline-block mb-3" title="Pemerintah Kabupaten Tangerang">
+            <PemkabLogos size="lg" />
+          </a>
           <p className="text-slate-400 leading-relaxed">
             Portal transparansi pembangunan Kabupaten Tangerang. Setiap angka selalu disertai tanggal data.
           </p>
