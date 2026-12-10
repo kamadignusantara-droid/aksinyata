@@ -36,7 +36,7 @@ export default function Footer() {
         <div>
           <div className="text-violet-200 font-semibold mb-3">Catatan</div>
           <p className="text-slate-400 leading-relaxed">
-            Beberapa data awal adalah contoh (ditandai <span className="mono text-teal-300">[CONTOH]</span>) dan akan diganti data OPD terverifikasi.
+            Data proyek dan program tahun berjalan dihimpun dari berita resmi Pemkab Tangerang; capaian 2024–2025 dari portal Satu Data Kabupaten Tangerang. Setiap item mencantumkan sumbernya.
           </p>
         </div>
       </div>

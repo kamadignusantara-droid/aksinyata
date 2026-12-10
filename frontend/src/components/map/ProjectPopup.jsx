@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { Progress } from "@/components/ui/progress";
 import { Badge } from "@/components/ui/badge";
-import { statusById, sectorById, formatDateID, formatIDR } from "@/lib/constants";
+import { statusById, sectorById, formatDateID, formatIDR, coverOf, progressLabel } from "@/lib/constants";
 import { MapPin, ExternalLink, AlertTriangle } from "lucide-react";
 import { useState } from "react";
 import { absUrl } from "@/lib/api";
@@ -14,7 +14,8 @@ export default function ProjectPopup({ open, onOpenChange, project }) {
 
   const s = statusById(project.status);
   const sec = sectorById(project.sector_id);
-  const photo = show === "before" ? project.before_photo_url : project.after_photo_url;
+  const hasBA = project.before_photo_url && project.after_photo_url;
+  const photo = hasBA ? (show === "before" ? project.before_photo_url : project.after_photo_url) : coverOf(project);
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
@@ -38,9 +39,9 @@ export default function ProjectPopup({ open, onOpenChange, project }) {
           <div className="px-5">
             <div className="relative rounded-lg overflow-hidden border border-slate-800 aspect-video bg-slate-900">
               <img src={absUrl(photo)} alt="" className="w-full h-full object-cover" />
-              <div className="absolute top-2 left-2 text-[10px] mono uppercase tracking-widest px-2 py-0.5 rounded bg-slate-950/80 border border-slate-700 text-slate-300">
+              {hasBA && <div className="absolute top-2 left-2 text-[10px] mono uppercase tracking-widest px-2 py-0.5 rounded bg-slate-950/80 border border-slate-700 text-slate-300">
                 {show === "before" ? "Sebelum" : "Sesudah"}
-              </div>
+              </div>}
             </div>
             {project.before_photo_url && project.after_photo_url && (
               <div className="flex gap-2 mt-2">
@@ -75,7 +76,7 @@ export default function ProjectPopup({ open, onOpenChange, project }) {
           <div>
             <div className="flex items-center justify-between text-[11px] mono mb-1">
               <span className="text-slate-400 uppercase tracking-widest">Progres</span>
-              <span className="text-slate-100 font-semibold">{project.progress_pct || 0}%</span>
+              <span className="text-slate-100 font-semibold">{progressLabel(project)}</span>
             </div>
             <Progress value={project.progress_pct || 0} className="h-1.5 bg-slate-800" />
           </div>

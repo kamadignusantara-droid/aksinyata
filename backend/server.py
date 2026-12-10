@@ -157,8 +157,35 @@ class ProjectBase(BaseModel):
     stages: List[dict] = Field(default_factory=list)
     before_photo_url: Optional[str] = ""
     after_photo_url: Optional[str] = ""
+    cover_photo_url: Optional[str] = ""
+    gallery: List[str] = Field(default_factory=list)
+    source_url: Optional[str] = ""
+    source_label: Optional[str] = ""
+    highlight: bool = False
+    location_approximate: bool = False
     verification_status: str = "draft"
     verification_note: Optional[str] = ""
+
+
+class ProgramBase(BaseModel):
+    """Program non-fisik (beasiswa, bantuan, layanan) — tampil di beranda tahun berjalan."""
+    name: str
+    sector_id: str
+    category: Optional[str] = ""
+    kecamatan_id: Optional[str] = ""
+    year: int = 2026
+    status: str = "berjalan"
+    description: Optional[str] = ""
+    metrics: List[dict] = Field(default_factory=list)
+    budget: Optional[float] = 0
+    opd: Optional[str] = ""
+    cover_photo_url: Optional[str] = ""
+    gallery: List[str] = Field(default_factory=list)
+    source_url: Optional[str] = ""
+    source_label: Optional[str] = ""
+    highlight: bool = True
+    sort_order: int = 50
+    verification_status: str = "draft"
 
 
 class FieldUpdateBase(BaseModel):
@@ -169,6 +196,7 @@ class FieldUpdateBase(BaseModel):
     sector_id: str
     kecamatan_id: str
     date: Optional[str] = ""
+    source_url: Optional[str] = ""
     verification_status: str = "draft"
 
 
@@ -223,6 +251,32 @@ class SettingsUpdate(BaseModel):
     pemkab_complaint_url: Optional[str] = None
     pemkab_complaint_label: Optional[str] = None
     methodology: Optional[str] = None
+    active_year: Optional[int] = None
+    hero_title: Optional[str] = None
+    hero_subtitle: Optional[str] = None
+    leader_name: Optional[str] = None
+    leader_title: Optional[str] = None
+    deputy_name: Optional[str] = None
+    deputy_title: Optional[str] = None
+    leader_photo_url: Optional[str] = None
+    banner_photo_url: Optional[str] = None
+    tagline: Optional[str] = None
+    show_programs_on_home: Optional[bool] = None
+    show_all_years_on_map: Optional[bool] = None
+
+
+SETTINGS_DEFAULTS = {
+    "active_year": 2026,
+    "hero_title": "Kabupaten Tangerang Bergerak",
+    "hero_subtitle": "Pembangunan dan program yang sedang berjalan tahun ini, langsung dari lapangan.",
+    "leader_name": "Moch. Maesyal Rasyid",
+    "leader_title": "Bupati Tangerang",
+    "deputy_name": "Intan Nurul Hikmah",
+    "deputy_title": "Wakil Bupati Tangerang",
+    "tagline": "Terwujudnya Masyarakat Kabupaten Tangerang yang Sejahtera dan Berdaya Saing",
+    "show_programs_on_home": True,
+    "show_all_years_on_map": False,
+}
 
 
 def _now():
@@ -264,7 +318,37 @@ async def ensure_seeded():
                     await db[name].insert_many([dict(d) for d in docs])
                     logging.info(f"Seeded {name}: {len(docs)}")
         await db.file_blobs.create_index("path", unique=True)
+        await apply_data_resmi()
         _seed_done = True
+
+
+_DATA_RESMI = ROOT_DIR / "data_resmi_2026.json"
+
+
+async def apply_data_resmi():
+    """Muat data resmi 2026 sekali (per versi). Tidak menimpa data yang sudah diubah admin."""
+    if not _DATA_RESMI.exists():
+        return
+    data = _json.loads(_DATA_RESMI.read_text(encoding="utf-8"))
+    version = data.get("version")
+    st = await db.settings.find_one({"id": "singleton"}) or {}
+    if st.get("data_resmi_version") == version:
+        return
+    for coll in ("projects", "programs", "field_updates"):
+        for doc in data.get(coll, []):
+            await db[coll].update_one({"id": doc["id"]}, {"$setOnInsert": doc}, upsert=True)
+    # Sembunyikan data contoh dari tampilan publik (tetap ada di admin sebagai Draft).
+    hide = {"$set": {"verification_status": "draft"}}
+    await db.projects.update_many({"name": {"$regex": r"^\[CONTOH\]"}}, hide)
+    await db.field_updates.update_many({"title": {"$regex": r"^\[CONTOH\]"}}, hide)
+    await db.issues.update_many({"title": {"$regex": r"^\[CONTOH\]"}}, hide)
+    defaults = {k: v for k, v in SETTINGS_DEFAULTS.items() if k not in st}
+    await db.settings.update_one(
+        {"id": "singleton"},
+        {"$set": {"data_resmi_version": version, **defaults}},
+        upsert=True,
+    )
+    logging.info(f"Data resmi {version} diterapkan")
 
 
 @app.middleware("http")
@@ -356,25 +440,72 @@ async def public_indicators(sector_id: Optional[str] = None):
 
 @api_router.get("/public/settings")
 async def public_settings():
-    row = await db.settings.find_one({"id": "singleton"}, {"_id": 0})
-    return row or {}
+    row = await db.settings.find_one({"id": "singleton"}, {"_id": 0}) or {}
+    return {**SETTINGS_DEFAULTS, **row}
+
+
+@api_router.get("/public/programs")
+async def public_programs(year: Optional[int] = None, sector_id: Optional[str] = None):
+    q: dict = {"verification_status": "tayang"}
+    if year:
+        q["year"] = year
+    if sector_id:
+        q["sector_id"] = sector_id
+    return await db.programs.find(q, {"_id": 0}).sort([("sort_order", 1), ("name", 1)]).to_list(1000)
+
+
+@api_router.get("/public/programs/{program_id}")
+async def public_program_detail(program_id: str):
+    row = await db.programs.find_one({"id": program_id, "verification_status": "tayang"}, {"_id": 0})
+    if not row:
+        raise HTTPException(status_code=404, detail="Program tidak ditemukan")
+    return row
+
+
+@api_router.get("/public/highlights")
+async def public_highlights(year: Optional[int] = None):
+    """Yang sedang berjalan pada tahun aktif: proyek + program, untuk beranda."""
+    st = await public_settings()
+    yr = year or int(st.get("active_year") or datetime.now().year)
+    projects = await db.projects.find(
+        {"verification_status": "tayang", "year": yr}, {"_id": 0}
+    ).sort([("highlight", -1), ("updated_at", -1)]).to_list(500)
+    programs = await db.programs.find(
+        {"verification_status": "tayang", "year": yr}, {"_id": 0}
+    ).sort([("sort_order", 1)]).to_list(500)
+    budget = sum((p.get("budget") or 0) for p in projects)
+    return {
+        "year": yr,
+        "projects": projects,
+        "programs": programs,
+        "summary": {
+            "projects": len(projects),
+            "berjalan": sum(1 for p in projects if p.get("status") == "berjalan"),
+            "selesai": sum(1 for p in projects if p.get("status") == "selesai"),
+            "rencana": sum(1 for p in projects if p.get("status") == "rencana"),
+            "programs": len(programs),
+            "budget_projects": budget,
+            "kecamatan": len({p.get("kecamatan_id") for p in projects}),
+        },
+    }
 
 
 @api_router.get("/public/stats")
-async def public_stats():
+async def public_stats(year: Optional[int] = None):
+    base: dict = {"verification_status": "tayang"}
+    if year:
+        base["year"] = year
     pipeline = [
-        {"$match": {"verification_status": "tayang"}},
+        {"$match": base},
         {"$group": {"_id": "$status", "count": {"$sum": 1}}},
     ]
     agg = await db.projects.aggregate(pipeline).to_list(10)
     counts = {row["_id"]: row["count"] for row in agg}
     total = sum(counts.values())
     selesai = counts.get("selesai", 0)
-    kec_covered = len(
-        await db.projects.distinct("kecamatan_id", {"verification_status": "tayang"})
-    )
+    kec_covered = len(await db.projects.distinct("kecamatan_id", base))
     latest = await db.projects.find(
-        {"verification_status": "tayang"}, {"_id": 0, "updated_at": 1}
+        base, {"_id": 0, "updated_at": 1}
     ).sort("updated_at", -1).limit(1).to_list(1)
     latest_updated = latest[0]["updated_at"] if latest else None
     return {
@@ -386,6 +517,7 @@ async def public_stats():
         "kecamatan_covered": kec_covered,
         "kecamatan_total": 29,
         "last_updated": latest_updated,
+        "year": year,
     }
 
 
@@ -512,6 +644,11 @@ async def admin_import_csv(file: UploadFile = File(...), admin: dict = Depends(r
                 "stages": [],
                 "before_photo_url": row.get("before_photo_url", "").strip(),
                 "after_photo_url": row.get("after_photo_url", "").strip(),
+                "cover_photo_url": row.get("cover_photo_url", "").strip(),
+                "gallery": [u.strip() for u in (row.get("gallery") or "").split("|") if u.strip()],
+                "source_url": row.get("source_url", "").strip(),
+                "source_label": row.get("source_label", "").strip(),
+                "highlight": (row.get("highlight") or "").strip().lower() in {"1", "ya", "true", "yes"},
                 "verification_status": row.get("verification_status", "draft").strip() or "draft",
                 "verification_note": row.get("verification_note", "").strip(),
                 "last_edited_by": admin["user_id"],
@@ -648,6 +785,43 @@ async def admin_update_indicator(item_id: str, payload: IndicatorBase, admin: di
 @api_router.delete("/admin/indicators/{item_id}")
 async def admin_delete_indicator(item_id: str, admin: dict = Depends(require_role("admin"))):
     if (await db.indicators.delete_one({"id": item_id})).deleted_count == 0:
+        raise HTTPException(404)
+    return {"ok": True}
+
+
+@api_router.get("/admin/programs")
+async def admin_programs(admin: dict = Depends(require_role("admin"))):
+    return await db.programs.find({}, {"_id": 0}).sort([("year", -1), ("sort_order", 1)]).to_list(2000)
+
+
+@api_router.post("/admin/programs")
+async def admin_create_program(payload: ProgramBase, admin: dict = Depends(require_role("admin"))):
+    data = payload.model_dump()
+    _validate_project(data)
+    data["id"] = str(uuid.uuid4())
+    data["created_at"] = _now()
+    data["updated_at"] = _now()
+    await db.programs.insert_one(data)
+    data.pop("_id", None)
+    return data
+
+
+@api_router.put("/admin/programs/{item_id}")
+async def admin_update_program(item_id: str, payload: ProgramBase, admin: dict = Depends(require_role("admin"))):
+    data = payload.model_dump()
+    _validate_project(data)
+    data["updated_at"] = _now()
+    res = await db.programs.find_one_and_update(
+        {"id": item_id}, {"$set": data}, projection={"_id": 0}, return_document=ReturnDocument.AFTER
+    )
+    if not res:
+        raise HTTPException(404, "Program tidak ditemukan")
+    return res
+
+
+@api_router.delete("/admin/programs/{item_id}")
+async def admin_delete_program(item_id: str, admin: dict = Depends(require_role("admin"))):
+    if (await db.programs.delete_one({"id": item_id})).deleted_count == 0:
         raise HTTPException(404)
     return {"ok": True}
 

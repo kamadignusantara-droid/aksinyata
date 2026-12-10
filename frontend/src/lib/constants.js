@@ -41,3 +41,19 @@ export const formatDateID = (iso) => {
     return d.toLocaleDateString("id-ID", { day: "numeric", month: "short", year: "numeric" });
   } catch { return "-"; }
 };
+
+// Foto utama: sampul → galeri pertama → sesudah → sebelum.
+export const coverOf = (x) => x?.cover_photo_url || x?.gallery?.[0] || x?.after_photo_url || x?.before_photo_url || "";
+
+// Semua foto unik untuk galeri.
+export const photosOf = (x) => [...new Set([x?.cover_photo_url, ...(x?.gallery || []), x?.after_photo_url, x?.before_photo_url].filter(Boolean))];
+
+export const formatNum = (v) => {
+  if (v === null || v === undefined || v === "") return "-";
+  if (typeof v !== "number") return String(v);
+  if (Math.abs(v) >= 1_000_000) return `${(v / 1_000_000).toLocaleString("id-ID", { maximumFractionDigits: 1 })} jt`;
+  return v.toLocaleString("id-ID", { maximumFractionDigits: 2 });
+};
+
+// Progres 0% pada proyek berjalan = belum ada laporan progres fisik.
+export const progressLabel = (p) => (p?.status === "berjalan" && !p?.progress_pct ? "Menunggu data OPD" : `${p?.progress_pct || 0}%`);

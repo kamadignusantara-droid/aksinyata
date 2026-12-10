@@ -2,13 +2,14 @@ import { useState } from "react";
 import { Navigate, NavLink, Outlet, Link } from "react-router-dom";
 import { useAuth, useClerk } from "@clerk/react";
 import { useQuery } from "@tanstack/react-query";
-import { LayoutDashboard, FolderKanban, Newspaper, AlertTriangle, Target, MessageSquare, Settings, LogOut, Map, Menu, X } from "lucide-react";
+import { LayoutDashboard, FolderKanban, Sparkles, Newspaper, AlertTriangle, Target, MessageSquare, Settings, LogOut, Map, Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useAdminApi } from "./useAdminApi";
 
 const NAV = [
   { to: "/admin", label: "Ringkasan", icon: LayoutDashboard, end: true, id: "overview" },
   { to: "/admin/proyek", label: "Proyek", icon: FolderKanban, id: "projects" },
+  { to: "/admin/program", label: "Program Unggulan", icon: Sparkles, id: "programs" },
   { to: "/admin/kabar", label: "Kabar Lapangan", icon: Newspaper, id: "updates" },
   { to: "/admin/isu", label: "Respons Isu", icon: AlertTriangle, id: "issues" },
   { to: "/admin/capaian", label: "Capaian & Target", icon: Target, id: "indicators" },

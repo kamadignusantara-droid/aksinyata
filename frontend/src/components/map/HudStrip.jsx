@@ -1,7 +1,7 @@
 import { Progress } from "@/components/ui/progress";
 import { formatDateID } from "@/lib/constants";
 
-export default function HudStrip({ stats, tilt, setTilt }) {
+export default function HudStrip({ stats, tilt, setTilt, yearLabel }) {
   if (!stats) stats = { total: 0, rencana: 0, berjalan: 0, selesai: 0, percent_selesai: 0, kecamatan_covered: 0, kecamatan_total: 29, last_updated: null };
   return (
     <div
@@ -9,7 +9,7 @@ export default function HudStrip({ stats, tilt, setTilt }) {
       className="hud-strong fixed top-16 left-3 right-3 lg:left-6 lg:right-6 z-20 rounded-xl px-3 py-2.5 sm:px-4 sm:py-3 flex flex-wrap items-center gap-x-5 gap-y-2 text-slate-100 shadow-2xl"
     >
       <div className="sm:flex-1 min-w-[70px]">
-        <div className="text-[10px] uppercase tracking-widest text-slate-400 mono">Total Proyek</div>
+        <div className="text-[10px] uppercase tracking-widest text-slate-400 mono">Proyek{yearLabel ? <span className="text-teal-300"> · {yearLabel}</span> : " total"}</div>
         <div data-testid="hud-total-projects-metric" className="mono font-bold text-xl sm:text-2xl text-cyan-300 leading-none mt-0.5">
           {stats.total}
         </div>

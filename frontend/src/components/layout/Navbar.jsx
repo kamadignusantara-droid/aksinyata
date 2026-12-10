@@ -8,7 +8,8 @@ const navItems = [
   { to: "/sektor", label: "Sektor" },
   { to: "/wilayah", label: "Wilayah" },
   { to: "/proyek", label: "Proyek" },
-  { to: "/capaian", label: "Capaian" },
+  { to: "/capaian-kinerja", label: "Capaian 2024–25" },
+  { to: "/capaian", label: "Target" },
   { to: "/kabar-lapangan", label: "Kabar Lapangan" },
   { to: "/data-laporan", label: "Data" },
   { to: "/partisipasi", label: "Partisipasi" },
@@ -32,7 +33,7 @@ export default function Navbar({ translucent = false }) {
             <div className="text-[10px] uppercase tracking-widest text-violet-300/80 mono">Kab. Tangerang</div>
           </div>
         </Link>
-        <nav className="hidden lg:flex items-center gap-1 ml-6">
+        <nav className="hidden lg:flex items-center gap-0.5 xl:gap-1 ml-3 xl:ml-6 overflow-x-auto">
           {navItems.map((n) => (
             <NavLink
               key={n.to}
@@ -40,7 +41,7 @@ export default function Navbar({ translucent = false }) {
               end={n.to === "/"}
               data-testid={`nav-${n.label.toLowerCase().replace(/\s/g, "-")}`}
               className={({ isActive }) =>
-                `px-3 py-1.5 rounded-md text-sm transition-colors ${
+                `px-2 xl:px-3 py-1.5 rounded-md text-[13px] xl:text-sm whitespace-nowrap transition-colors ${
                   isActive ? "text-white bg-gradient-to-r from-violet-600/80 via-blue-600/70 to-teal-500/70 shadow-[0_0_12px_rgba(99,102,241,0.35)]" : "text-slate-300 hover:text-teal-200 hover:bg-violet-500/15"
                 }`
               }

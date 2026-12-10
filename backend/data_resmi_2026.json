@@ -1,0 +1,1365 @@
+{
+ "version": "2026-12-10",
+ "projects": [
+  {
+   "id": "resmi-underpass-bitung",
+   "name": "Pembangunan Underpass Bitung",
+   "sector_id": "infrastruktur",
+   "kecamatan_id": "curug",
+   "kecamatan_name": "Curug",
+   "address": "Simpang Bitung, Kecamatan Curug",
+   "status": "berjalan",
+   "progress_pct": 71,
+   "latitude": -6.252,
+   "longitude": 106.566,
+   "location_approximate": true,
+   "description": "Underpass di Bitung, Kecamatan Curug, untuk mengurai kemacetan di simpul Bitung. Ditinjau Menko Infrastruktur dan Pembangunan Kewilayahan bersama Gubernur Banten dan Bupati Tangerang pada 6 November 2026.",
+   "benefit": "Mengurai kemacetan dan melancarkan arus kendaraan di kawasan Bitung–Curug.",
+   "budget": 87000000000,
+   "funding_source": "",
+   "opd": "",
+   "year": 2026,
+   "start_date": "",
+   "target_end_date": "",
+   "stages": [
+    {
+     "label": "Perencanaan",
+     "done": true
+    },
+    {
+     "label": "Lelang",
+     "done": true
+    },
+    {
+     "label": "Pelaksanaan",
+     "done": false
+    },
+    {
+     "label": "Serah terima (PHO)",
+     "done": false
+    }
+   ],
+   "before_photo_url": "",
+   "after_photo_url": "",
+   "cover_photo_url": "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-41facf9d-adeb-4be3-afe3-2f95526ff654.jpeg",
+   "gallery": [
+    "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-41facf9d-adeb-4be3-afe3-2f95526ff654.jpeg"
+   ],
+   "source_url": "https://tangerangkab.go.id/detail-berita/bupati-tangerang-bersama-gubernur-banten-dampjngi-ahy-tinjau-underpass-bitung-progres-capai-707-persen",
+   "source_label": "Berita resmi tangerangkab.go.id, 6 Nov 2026",
+   "highlight": true,
+   "verification_status": "tayang",
+   "verification_note": "Dihimpun dari berita resmi Pemkab Tangerang. Mohon konfirmasi angka progres ke OPD pelaksana.",
+   "last_edited_by": "data-resmi-2026",
+   "last_edited_at": "2026-12-10T09:00:00+00:00",
+   "created_at": "2026-12-10T09:00:00+00:00",
+   "updated_at": "2026-12-10T09:00:00+00:00"
+  },
+  {
+   "id": "resmi-jembatan-kalibaru",
+   "name": "Duplikasi Jembatan Kalibaru–Tanjung Burung",
+   "sector_id": "infrastruktur",
+   "kecamatan_id": "teluknaga",
+   "kecamatan_name": "Teluknaga",
+   "address": "Kalibaru–Tanjung Burung, Kecamatan Teluknaga",
+   "status": "berjalan",
+   "progress_pct": 0,
+   "latitude": -6.095,
+   "longitude": 106.705,
+   "location_approximate": true,
+   "description": "Pembangunan jembatan duplikasi di samping jembatan eksisting berusia sekitar 36 tahun yang menjadi titik kemacetan pada jam sibuk pagi dan sore. Peletakan batu pertama 25 November 2026.",
+   "benefit": "Memangkas waktu tempuh warga yang bisa mencapai 1,5–2 jam saat jam sibuk dan meningkatkan keselamatan.",
+   "budget": 91000000000,
+   "funding_source": "",
+   "opd": "Dinas Bina Marga dan Sumber Daya Air",
+   "year": 2026,
+   "start_date": "2026-11-25",
+   "target_end_date": "",
+   "stages": [
+    {
+     "label": "Perencanaan",
+     "done": true
+    },
+    {
+     "label": "Lelang",
+     "done": true
+    },
+    {
+     "label": "Peletakan batu pertama",
+     "done": true
+    },
+    {
+     "label": "Konstruksi",
+     "done": false
+    },
+    {
+     "label": "Serah terima",
+     "done": false
+    }
+   ],
+   "before_photo_url": "",
+   "after_photo_url": "",
+   "cover_photo_url": "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-2d71053f-edb4-4d15-bdf4-130427deafb0.jpeg",
+   "gallery": [
+    "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-2d71053f-edb4-4d15-bdf4-130427deafb0.jpeg"
+   ],
+   "source_url": "https://tangerangkab.go.id/detail-berita/bupati-tangerang-groundbreaking-pembangunan-jembatan-kalibaru-tanjung-burung",
+   "source_label": "Berita resmi tangerangkab.go.id, 25 Nov 2026",
+   "highlight": true,
+   "verification_status": "tayang",
+   "verification_note": "Dihimpun dari berita resmi Pemkab Tangerang. Mohon konfirmasi angka progres ke OPD pelaksana.",
+   "last_edited_by": "data-resmi-2026",
+   "last_edited_at": "2026-12-10T09:00:00+00:00",
+   "created_at": "2026-12-10T09:00:00+00:00",
+   "updated_at": "2026-12-10T09:00:00+00:00"
+  },
+  {
+   "id": "resmi-tanggul-cimanceuri",
+   "name": "Tanggul Sungai Cimanceuri (Multiyears 2026–2027)",
+   "sector_id": "lingkungan",
+   "kecamatan_id": "pagedangan",
+   "kecamatan_name": "Pagedangan",
+   "address": "Desa Karang Tengah, Kecamatan Pagedangan",
+   "status": "berjalan",
+   "progress_pct": 0,
+   "latitude": -6.28,
+   "longitude": 106.637,
+   "location_approximate": true,
+   "description": "Penanganan longsor tebing Sungai Cimanceuri di Desa Karang Tengah: dinding kantilever/tembok penahan tanah 98 m (tinggi rata-rata 6 m) dan bronjong 168 m. Kontrak tahun jamak 2026–2027.",
+   "benefit": "Memulihkan akses jalan warga yang sempat harus memutar hampir 700 meter dan mencegah longsor susulan.",
+   "budget": 0,
+   "funding_source": "",
+   "opd": "Dinas Bina Marga dan Sumber Daya Air",
+   "year": 2026,
+   "start_date": "2026-11-17",
+   "target_end_date": "2027-12-31",
+   "stages": [
+    {
+     "label": "Perencanaan",
+     "done": true
+    },
+    {
+     "label": "Lelang",
+     "done": true
+    },
+    {
+     "label": "Peletakan batu pertama",
+     "done": true
+    },
+    {
+     "label": "Konstruksi 2026",
+     "done": false
+    },
+    {
+     "label": "Konstruksi 2027",
+     "done": false
+    },
+    {
+     "label": "Serah terima",
+     "done": false
+    }
+   ],
+   "before_photo_url": "",
+   "after_photo_url": "",
+   "cover_photo_url": "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-048fbe9d-8453-4ab0-be73-426013b64f45.jpeg",
+   "gallery": [
+    "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-048fbe9d-8453-4ab0-be73-426013b64f45.jpeg"
+   ],
+   "source_url": "https://tangerangkab.go.id/detail-berita/bupati-tangerang-lakukan-ground-breaking-pembangunan-tanggul-sungai-cimanceuri-pagedangan",
+   "source_label": "Berita resmi tangerangkab.go.id, 17 Nov 2026",
+   "highlight": true,
+   "verification_status": "tayang",
+   "verification_note": "Dihimpun dari berita resmi Pemkab Tangerang. Mohon konfirmasi angka progres ke OPD pelaksana.",
+   "last_edited_by": "data-resmi-2026",
+   "last_edited_at": "2026-12-10T09:00:00+00:00",
+   "created_at": "2026-12-10T09:00:00+00:00",
+   "updated_at": "2026-12-10T09:00:00+00:00"
+  },
+  {
+   "id": "resmi-jalan-cangkudu-cisoka",
+   "name": "Rekonstruksi Jalan Cangkudu–Cisoka (1,38 km)",
+   "sector_id": "infrastruktur",
+   "kecamatan_id": "cisoka",
+   "kecamatan_name": "Cisoka",
+   "address": "Ruas Cangkudu–Cisoka",
+   "status": "berjalan",
+   "progress_pct": 0,
+   "latitude": -6.241,
+   "longitude": 106.434,
+   "location_approximate": true,
+   "description": "Rekonstruksi 1,38 km dari sekitar 1,58 km ruas yang rusak berat (panjang ruas ±4 km). Masa kerja 150 hari kalender, 27 Juli – 23 Desember 2026.",
+   "benefit": "Jalan penghubung Balaraja–Cisoka kembali mantap untuk mobilitas dan distribusi barang.",
+   "budget": 0,
+   "funding_source": "",
+   "opd": "Dinas Bina Marga dan Sumber Daya Air",
+   "year": 2026,
+   "start_date": "2026-07-27",
+   "target_end_date": "2026-12-23",
+   "stages": [
+    {
+     "label": "Perencanaan",
+     "done": true
+    },
+    {
+     "label": "Lelang",
+     "done": true
+    },
+    {
+     "label": "Pelaksanaan",
+     "done": false
+    },
+    {
+     "label": "Serah terima",
+     "done": false
+    }
+   ],
+   "before_photo_url": "",
+   "after_photo_url": "",
+   "cover_photo_url": "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-84c94692-a77a-47c3-baf3-ec3d4846542a.jpeg",
+   "gallery": [
+    "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-84c94692-a77a-47c3-baf3-ec3d4846542a.jpeg"
+   ],
+   "source_url": "https://tangerangkab.go.id/detail-berita/tinjau-rekonstruksi-jalan-cangkudu-cisoka-bupati-tangerang-targetkan-138-kilometer-rampung-akhir-2026",
+   "source_label": "Berita resmi tangerangkab.go.id, 24 Agu 2026",
+   "highlight": true,
+   "verification_status": "tayang",
+   "verification_note": "Dihimpun dari berita resmi Pemkab Tangerang. Mohon konfirmasi angka progres ke OPD pelaksana.",
+   "last_edited_by": "data-resmi-2026",
+   "last_edited_at": "2026-12-10T09:00:00+00:00",
+   "created_at": "2026-12-10T09:00:00+00:00",
+   "updated_at": "2026-12-10T09:00:00+00:00"
+  },
+  {
+   "id": "resmi-jalan-cadas-sepatan-jati",
+   "name": "Rekonstruksi Jalan Cadas–Sepatan–Jati (2,225 km beton)",
+   "sector_id": "infrastruktur",
+   "kecamatan_id": "sepatan",
+   "kecamatan_name": "Sepatan",
+   "address": "Ruas Cadas–Sepatan–Jati",
+   "status": "berjalan",
+   "progress_pct": 0,
+   "latitude": -6.166,
+   "longitude": 106.58,
+   "location_approximate": true,
+   "description": "Penanganan tipe beton (tebal 30 cm, mutu Fs 45 MPa) sepanjang 2,225 km pada titik rusak dari ruas 9,47 km, terbagi tiga segmen. Masa kerja 150 hari kalender mulai 27 Juli 2026.",
+   "benefit": "Ruas penghubung Sepatan–Pakuhaji–Sukadiri lebih awet dan aman dilalui.",
+   "budget": 0,
+   "funding_source": "",
+   "opd": "Dinas Bina Marga dan Sumber Daya Air",
+   "year": 2026,
+   "start_date": "2026-07-27",
+   "target_end_date": "2026-12-23",
+   "stages": [
+    {
+     "label": "Perencanaan",
+     "done": true
+    },
+    {
+     "label": "Lelang",
+     "done": true
+    },
+    {
+     "label": "Pelaksanaan",
+     "done": false
+    },
+    {
+     "label": "Serah terima",
+     "done": false
+    }
+   ],
+   "before_photo_url": "",
+   "after_photo_url": "",
+   "cover_photo_url": "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-21903158-7eac-4363-a1d6-f711382023c9.jpeg",
+   "gallery": [
+    "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-21903158-7eac-4363-a1d6-f711382023c9.jpeg"
+   ],
+   "source_url": "https://tangerangkab.go.id/detail-berita/rekonstruksi-ruas-jalan-cadas-sepatan-jati-dan-gardu-tanah-merah-dimulai",
+   "source_label": "Berita resmi tangerangkab.go.id, 29 Jul 2026",
+   "highlight": true,
+   "verification_status": "tayang",
+   "verification_note": "Dihimpun dari berita resmi Pemkab Tangerang. Mohon konfirmasi angka progres ke OPD pelaksana.",
+   "last_edited_by": "data-resmi-2026",
+   "last_edited_at": "2026-12-10T09:00:00+00:00",
+   "created_at": "2026-12-10T09:00:00+00:00",
+   "updated_at": "2026-12-10T09:00:00+00:00"
+  },
+  {
+   "id": "resmi-jalan-gardu-tanah-merah",
+   "name": "Rekonstruksi Jalan Gardu–Tanah Merah (2,63 km beton)",
+   "sector_id": "infrastruktur",
+   "kecamatan_id": "sukadiri",
+   "kecamatan_name": "Sukadiri",
+   "address": "Ruas Gardu–Tanah Merah",
+   "status": "berjalan",
+   "progress_pct": 0,
+   "latitude": -6.096,
+   "longitude": 106.552,
+   "location_approximate": true,
+   "description": "Penanganan tipe beton 2,63 km (lebar 7 m) dari ruas 8,41 km yang rusak berat 4,25 km. Sisa 1,62 km dialokasikan pada anggaran berikutnya, ditargetkan tuntas paling lambat 2027.",
+   "benefit": "Akses warga Sukadiri, Pakuhaji, Mauk, dan sekitarnya lebih lancar.",
+   "budget": 0,
+   "funding_source": "",
+   "opd": "Dinas Bina Marga dan Sumber Daya Air",
+   "year": 2026,
+   "start_date": "2026-07-27",
+   "target_end_date": "2026-12-23",
+   "stages": [
+    {
+     "label": "Perencanaan",
+     "done": true
+    },
+    {
+     "label": "Lelang",
+     "done": true
+    },
+    {
+     "label": "Pelaksanaan 2026",
+     "done": false
+    },
+    {
+     "label": "Lanjutan 1,62 km (2027)",
+     "done": false
+    }
+   ],
+   "before_photo_url": "",
+   "after_photo_url": "",
+   "cover_photo_url": "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-21903158-7eac-4363-a1d6-f711382023c9.jpeg",
+   "gallery": [
+    "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-21903158-7eac-4363-a1d6-f711382023c9.jpeg"
+   ],
+   "source_url": "https://tangerangkab.go.id/detail-berita/rekonstruksi-ruas-jalan-cadas-sepatan-jati-dan-gardu-tanah-merah-dimulai",
+   "source_label": "Berita resmi tangerangkab.go.id, 29 Jul 2026",
+   "highlight": true,
+   "verification_status": "tayang",
+   "verification_note": "Dihimpun dari berita resmi Pemkab Tangerang. Mohon konfirmasi angka progres ke OPD pelaksana.",
+   "last_edited_by": "data-resmi-2026",
+   "last_edited_at": "2026-12-10T09:00:00+00:00",
+   "created_at": "2026-12-10T09:00:00+00:00",
+   "updated_at": "2026-12-10T09:00:00+00:00"
+  },
+  {
+   "id": "resmi-jalan-ceplak-kronjo",
+   "name": "Rekonstruksi Jalan Pasar Ceplak – Tugu Kronjo (>11 km)",
+   "sector_id": "infrastruktur",
+   "kecamatan_id": "kronjo",
+   "kecamatan_name": "Kronjo",
+   "address": "Pasar Ceplak – Tugu Kronjo",
+   "status": "berjalan",
+   "progress_pct": 0,
+   "latitude": -6.071,
+   "longitude": 106.442,
+   "location_approximate": true,
+   "description": "Rekonstruksi jalan dari Pasar Ceplak hingga perbatasan Tugu Kronjo sepanjang lebih dari 11 km. Peletakan batu pertama 3 Agustus 2026, target 150 hari kalender.",
+   "benefit": "Koridor utara–barat kabupaten tersambung jalan yang mantap.",
+   "budget": 0,
+   "funding_source": "",
+   "opd": "Dinas Bina Marga dan Sumber Daya Air",
+   "year": 2026,
+   "start_date": "2026-08-03",
+   "target_end_date": "",
+   "stages": [
+    {
+     "label": "Perencanaan",
+     "done": true
+    },
+    {
+     "label": "Lelang",
+     "done": true
+    },
+    {
+     "label": "Peletakan batu pertama",
+     "done": true
+    },
+    {
+     "label": "Pelaksanaan",
+     "done": false
+    },
+    {
+     "label": "Serah terima",
+     "done": false
+    }
+   ],
+   "before_photo_url": "",
+   "after_photo_url": "",
+   "cover_photo_url": "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-9c521130-45b5-4894-b719-e463c6c94d7e.jpeg",
+   "gallery": [
+    "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-9c521130-45b5-4894-b719-e463c6c94d7e.jpeg"
+   ],
+   "source_url": "https://tangerangkab.go.id/detail-berita/groundbreaking-jalan-ceplak-kronjo-bupati-maesyal-pastikan-pembangunan-sesuai-spesifikasi",
+   "source_label": "Berita resmi tangerangkab.go.id, 3 Agu 2026",
+   "highlight": true,
+   "verification_status": "tayang",
+   "verification_note": "Dihimpun dari berita resmi Pemkab Tangerang. Mohon konfirmasi angka progres ke OPD pelaksana.",
+   "last_edited_by": "data-resmi-2026",
+   "last_edited_at": "2026-12-10T09:00:00+00:00",
+   "created_at": "2026-12-10T09:00:00+00:00",
+   "updated_at": "2026-12-10T09:00:00+00:00"
+  },
+  {
+   "id": "resmi-smp-satya-muda",
+   "name": "Pembangunan 8 Ruang Kelas SMP Satya Muda Gemilang",
+   "sector_id": "pendidikan",
+   "kecamatan_id": "tigaraksa",
+   "kecamatan_name": "Tigaraksa",
+   "address": "Kecamatan Tigaraksa, Kabupaten Tangerang",
+   "status": "berjalan",
+   "progress_pct": 0,
+   "latitude": -6.248,
+   "longitude": 106.476,
+   "location_approximate": true,
+   "description": "Pembangunan delapan ruang kelas baru: empat dari CSR Bank BJB dan empat dari CSR PDAM. Peletakan batu pertama 4 Desember 2026.",
+   "benefit": "Anak dari keluarga dengan keterbatasan ekonomi belajar di ruang kelas yang aman dan nyaman.",
+   "budget": 0,
+   "funding_source": "CSR Bank BJB & PDAM",
+   "opd": "",
+   "year": 2026,
+   "start_date": "2026-12-04",
+   "target_end_date": "",
+   "stages": [
+    {
+     "label": "Perencanaan",
+     "done": true
+    },
+    {
+     "label": "Peletakan batu pertama",
+     "done": true
+    },
+    {
+     "label": "Konstruksi",
+     "done": false
+    },
+    {
+     "label": "Serah terima",
+     "done": false
+    }
+   ],
+   "before_photo_url": "",
+   "after_photo_url": "",
+   "cover_photo_url": "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-3ef200a9-4742-44d4-b555-06b3c315ca3f.jpeg",
+   "gallery": [
+    "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-3ef200a9-4742-44d4-b555-06b3c315ca3f.jpeg"
+   ],
+   "source_url": "https://tangerangkab.go.id/detail-berita/bupati-maesyal-letakkan-batu-pertama-pembangunan-smp-satya-muda-gemilang-tambah-delapan-ruang-kelas-baru",
+   "source_label": "Berita resmi tangerangkab.go.id, 4 Des 2026",
+   "highlight": true,
+   "verification_status": "tayang",
+   "verification_note": "Dihimpun dari berita resmi Pemkab Tangerang. Mohon konfirmasi angka progres ke OPD pelaksana.",
+   "last_edited_by": "data-resmi-2026",
+   "last_edited_at": "2026-12-10T09:00:00+00:00",
+   "created_at": "2026-12-10T09:00:00+00:00",
+   "updated_at": "2026-12-10T09:00:00+00:00"
+  },
+  {
+   "id": "resmi-sdn-pagenjahan",
+   "name": "Pembangunan Kembali Ruang Kelas SDN Pagenjahan",
+   "sector_id": "pendidikan",
+   "kecamatan_id": "kronjo",
+   "kecamatan_name": "Kronjo",
+   "address": "Desa Pagenjahan, Kecamatan Kronjo",
+   "status": "berjalan",
+   "progress_pct": 0,
+   "latitude": -6.077,
+   "longitude": 106.448,
+   "location_approximate": true,
+   "description": "Ruang kelas yang terbakar dibangun kembali mulai Senin setelah peninjauan Bupati pada 5 Desember 2026; sementara itu kelas III dan IV belajar bergiliran.",
+   "benefit": "Kegiatan belajar siswa kembali normal di ruang kelas yang layak.",
+   "budget": 0,
+   "funding_source": "",
+   "opd": "Dinas Pendidikan",
+   "year": 2026,
+   "start_date": "2026-12-07",
+   "target_end_date": "",
+   "stages": [
+    {
+     "label": "Peninjauan & penanganan darurat",
+     "done": true
+    },
+    {
+     "label": "Pembangunan kembali",
+     "done": false
+    },
+    {
+     "label": "Kelas dipakai kembali",
+     "done": false
+    }
+   ],
+   "before_photo_url": "",
+   "after_photo_url": "",
+   "cover_photo_url": "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-72cd8edd-563e-43dc-a50d-c2f5621ebe69.jpeg",
+   "gallery": [
+    "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-72cd8edd-563e-43dc-a50d-c2f5621ebe69.jpeg"
+   ],
+   "source_url": "https://tangerangkab.go.id/detail-berita/gerak-cepat-tangani-sekolah-terbakar-bupati-maesyal-rasyid-instruksikan-sdn-pagenjahan-dibangun-kembali-mulai-senin",
+   "source_label": "Berita resmi tangerangkab.go.id, 5 Des 2026",
+   "highlight": true,
+   "verification_status": "tayang",
+   "verification_note": "Dihimpun dari berita resmi Pemkab Tangerang. Mohon konfirmasi angka progres ke OPD pelaksana.",
+   "last_edited_by": "data-resmi-2026",
+   "last_edited_at": "2026-12-10T09:00:00+00:00",
+   "created_at": "2026-12-10T09:00:00+00:00",
+   "updated_at": "2026-12-10T09:00:00+00:00"
+  },
+  {
+   "id": "resmi-drainase-kutabaru",
+   "name": "Normalisasi Drainase Jalan Kutabaru (1,3 km)",
+   "sector_id": "lingkungan",
+   "kecamatan_id": "pasar-kemis",
+   "kecamatan_name": "Pasar Kemis",
+   "address": "Jalan Kutabaru, Kecamatan Pasar Kemis",
+   "status": "berjalan",
+   "progress_pct": 0,
+   "latitude": -6.199,
+   "longitude": 106.577,
+   "location_approximate": true,
+   "description": "Pengerukan lumpur dan pengangkatan sampah saluran 1,3 km di sisi Jalan Kutabaru yang belum ber-U-ditch, melibatkan sekitar 60 personel gabungan dan alat berat.",
+   "benefit": "Mengurangi genangan dan banjir saat musim hujan.",
+   "budget": 0,
+   "funding_source": "",
+   "opd": "Dinas Bina Marga dan Sumber Daya Air",
+   "year": 2026,
+   "start_date": "2026-12-02",
+   "target_end_date": "",
+   "stages": [
+    {
+     "label": "Normalisasi",
+     "done": true
+    },
+    {
+     "label": "Pemasangan U-ditch",
+     "done": false
+    }
+   ],
+   "before_photo_url": "",
+   "after_photo_url": "",
+   "cover_photo_url": "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-9c1c12e3-45eb-4202-8739-313a6d5f90f1.jpeg",
+   "gallery": [
+    "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-9c1c12e3-45eb-4202-8739-313a6d5f90f1.jpeg"
+   ],
+   "source_url": "https://tangerangkab.go.id/detail-berita/jelang-hari-bakti-pu-dbmsda-dan-kelurahan-kutabaru-normalisasi-saluran-drainase-sepanjang-13-kilometer",
+   "source_label": "Berita resmi tangerangkab.go.id, 2 Des 2026",
+   "highlight": true,
+   "verification_status": "tayang",
+   "verification_note": "Dihimpun dari berita resmi Pemkab Tangerang. Mohon konfirmasi angka progres ke OPD pelaksana.",
+   "last_edited_by": "data-resmi-2026",
+   "last_edited_at": "2026-12-10T09:00:00+00:00",
+   "created_at": "2026-12-10T09:00:00+00:00",
+   "updated_at": "2026-12-10T09:00:00+00:00"
+  },
+  {
+   "id": "resmi-kabel-bawah-tanah",
+   "name": "Relokasi Kabel Udara ke Bawah Tanah (15 ruas)",
+   "sector_id": "infrastruktur",
+   "kecamatan_id": "tigaraksa",
+   "kecamatan_name": "Tigaraksa",
+   "address": "Jalan Syekh Nawawi, Tigaraksa (awal)",
+   "status": "berjalan",
+   "progress_pct": 0,
+   "latitude": -6.262,
+   "longitude": 106.466,
+   "location_approximate": true,
+   "description": "Relokasi kabel fiber optik udara menjadi kabel tanam bersama Apjatel tanpa APBD, dimulai di Jalan Syekh Nawawi. Target 15 ruas dalam satu tahun, 10 ruas prioritas termasuk Legok–Karawaci.",
+   "benefit": "Jalan lebih rapi dan aman dari kabel menjuntai.",
+   "budget": 0,
+   "funding_source": "Mitra Apjatel (tanpa APBD)",
+   "opd": "",
+   "year": 2026,
+   "start_date": "2026-04-29",
+   "target_end_date": "",
+   "stages": [
+    {
+     "label": "Ruas Syekh Nawawi dimulai",
+     "done": true
+    },
+    {
+     "label": "10 ruas prioritas",
+     "done": false
+    },
+    {
+     "label": "15 ruas tuntas",
+     "done": false
+    }
+   ],
+   "before_photo_url": "",
+   "after_photo_url": "",
+   "cover_photo_url": "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-57777267-8d27-449a-8ee6-26935412a6e6.jpeg",
+   "gallery": [
+    "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-57777267-8d27-449a-8ee6-26935412a6e6.jpeg"
+   ],
+   "source_url": "https://tangerangkab.go.id/detail-berita/gandeng-apjatel-wabup-targetkan-15-ruas-jalan-bebas-kabel-udara-tanpa-gunakan-apbd",
+   "source_label": "Berita resmi tangerangkab.go.id, 29 Apr 2026",
+   "highlight": true,
+   "verification_status": "tayang",
+   "verification_note": "Dihimpun dari berita resmi Pemkab Tangerang. Mohon konfirmasi angka progres ke OPD pelaksana.",
+   "last_edited_by": "data-resmi-2026",
+   "last_edited_at": "2026-12-10T09:00:00+00:00",
+   "created_at": "2026-12-10T09:00:00+00:00",
+   "updated_at": "2026-12-10T09:00:00+00:00"
+  },
+  {
+   "id": "resmi-tps3r-tigaraksa",
+   "name": "Rencana TPS3R Desa Pematang & Pasir Nangka",
+   "sector_id": "lingkungan",
+   "kecamatan_id": "tigaraksa",
+   "kecamatan_name": "Tigaraksa",
+   "address": "Kecamatan Tigaraksa, Kabupaten Tangerang",
+   "status": "rencana",
+   "progress_pct": 0,
+   "latitude": -6.244,
+   "longitude": 106.482,
+   "location_approximate": true,
+   "description": "Peninjauan lahan rencana Tempat Pengolahan Sampah Reduce-Reuse-Recycle oleh Wakil Bupati, bagian dari program SELARAS (sampah, banjir, rumah layak).",
+   "benefit": "Sampah terolah di dekat sumbernya sehingga beban TPA berkurang.",
+   "budget": 0,
+   "funding_source": "",
+   "opd": "",
+   "year": 2026,
+   "start_date": "",
+   "target_end_date": "",
+   "stages": [
+    {
+     "label": "Peninjauan lahan",
+     "done": true
+    },
+    {
+     "label": "Penyiapan sarana",
+     "done": false
+    },
+    {
+     "label": "Pembangunan",
+     "done": false
+    },
+    {
+     "label": "Operasional",
+     "done": false
+    }
+   ],
+   "before_photo_url": "",
+   "after_photo_url": "",
+   "cover_photo_url": "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-27f3c54e-e7f5-4735-9e5f-763e8840c3ed.jpeg",
+   "gallery": [
+    "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-27f3c54e-e7f5-4735-9e5f-763e8840c3ed.jpeg"
+   ],
+   "source_url": "https://tangerangkab.go.id/detail-berita/tinjau-lahan-rencana-pembangunan-tps3r-di-desa-pematang-dan-pasir-nangka-kecamatan-tigaraksa-wabup-intan-dorong-pengelolaan-sampah-berbasis-teknologi",
+   "source_label": "Berita resmi tangerangkab.go.id, 6 Agu 2026",
+   "highlight": true,
+   "verification_status": "tayang",
+   "verification_note": "Dihimpun dari berita resmi Pemkab Tangerang. Mohon konfirmasi angka progres ke OPD pelaksana.",
+   "last_edited_by": "data-resmi-2026",
+   "last_edited_at": "2026-12-10T09:00:00+00:00",
+   "created_at": "2026-12-10T09:00:00+00:00",
+   "updated_at": "2026-12-10T09:00:00+00:00"
+  },
+  {
+   "id": "resmi-lumbung-pangan",
+   "name": "Lumbung Pangan Masyarakat (5 unit 2026)",
+   "sector_id": "pangan",
+   "kecamatan_id": "mekar-baru",
+   "kecamatan_name": "Mekar Baru",
+   "address": "Desa Gandaria, Kecamatan Mekar Baru",
+   "status": "selesai",
+   "progress_pct": 100,
+   "latitude": -6.098,
+   "longitude": 106.381,
+   "location_approximate": true,
+   "description": "Lima unit Lumbung Pangan Masyarakat berukuran sekitar 3×4 m berkapasitas lebih dari 3 ton gabah; kunci bangunan di Desa Gandaria diserahkan 28 Agustus 2026.",
+   "benefit": "Kelompok tani punya cadangan pangan sendiri.",
+   "budget": 0,
+   "funding_source": "",
+   "opd": "Dinas Pertanian dan Ketahanan Pangan",
+   "year": 2026,
+   "start_date": "",
+   "target_end_date": "",
+   "stages": [
+    {
+     "label": "Pembangunan",
+     "done": true
+    },
+    {
+     "label": "Serah terima",
+     "done": true
+    }
+   ],
+   "before_photo_url": "",
+   "after_photo_url": "",
+   "cover_photo_url": "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-3cb6a1b4-c665-434c-b3a5-895e48191045.jpeg",
+   "gallery": [
+    "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-3cb6a1b4-c665-434c-b3a5-895e48191045.jpeg"
+   ],
+   "source_url": "https://tangerangkab.go.id/detail-berita/perkuat-cadangan-pangan-masyarakat-pemkab-tangerang-bangun-lumbung-pangan-masyarakat",
+   "source_label": "Berita resmi tangerangkab.go.id, 28 Agu 2026",
+   "highlight": true,
+   "verification_status": "tayang",
+   "verification_note": "Dihimpun dari berita resmi Pemkab Tangerang. Mohon konfirmasi angka progres ke OPD pelaksana.",
+   "last_edited_by": "data-resmi-2026",
+   "last_edited_at": "2026-12-10T09:00:00+00:00",
+   "created_at": "2026-12-10T09:00:00+00:00",
+   "updated_at": "2026-12-10T09:00:00+00:00"
+  },
+  {
+   "id": "resmi-jembatan-garuda-patrasana",
+   "name": "Jembatan Garuda Desa Patrasana",
+   "sector_id": "infrastruktur",
+   "kecamatan_id": "kresek",
+   "kecamatan_name": "Kresek",
+   "address": "Kampung Dukuh, Desa Patrasana, Kecamatan Kresek",
+   "status": "selesai",
+   "progress_pct": 100,
+   "latitude": -6.154,
+   "longitude": 106.388,
+   "location_approximate": true,
+   "description": "Bagian dari 22 Jembatan Garuda Merah Putih kolaborasi TNI (8) dan Polri (14) dengan Pemkab dan dunia usaha. Diresmikan 29 Juni 2026.",
+   "benefit": "Akses warga, anak sekolah, dan distribusi hasil usaha antardesa lebih cepat.",
+   "budget": 0,
+   "funding_source": "Kolaborasi TNI–Polri–Pemkab–swasta",
+   "opd": "",
+   "year": 2026,
+   "start_date": "",
+   "target_end_date": "",
+   "stages": [
+    {
+     "label": "Pembangunan",
+     "done": true
+    },
+    {
+     "label": "Peresmian",
+     "done": true
+    }
+   ],
+   "before_photo_url": "",
+   "after_photo_url": "",
+   "cover_photo_url": "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-10a9d579-fe56-49b3-ad52-51fa5aa4d674.jpeg",
+   "gallery": [
+    "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-10a9d579-fe56-49b3-ad52-51fa5aa4d674.jpeg"
+   ],
+   "source_url": "https://tangerangkab.go.id/detail-berita/peresmian-jembatan-garuda-di-desa-patrasana-perkuat-akses-dan-perekonomian-warga",
+   "source_label": "Berita resmi tangerangkab.go.id, 30 Jun 2026",
+   "highlight": true,
+   "verification_status": "tayang",
+   "verification_note": "Dihimpun dari berita resmi Pemkab Tangerang. Mohon konfirmasi angka progres ke OPD pelaksana.",
+   "last_edited_by": "data-resmi-2026",
+   "last_edited_at": "2026-12-10T09:00:00+00:00",
+   "created_at": "2026-12-10T09:00:00+00:00",
+   "updated_at": "2026-12-10T09:00:00+00:00"
+  }
+ ],
+ "programs": [
+  {
+   "id": "resmi-beasiswa-gemilang",
+   "name": "Beasiswa Tangerang Gemilang 2026",
+   "sector_id": "pendidikan",
+   "category": "Beasiswa",
+   "kecamatan_id": "",
+   "year": 2026,
+   "status": "berjalan",
+   "description": "Beasiswa kuliah D3–S1 bagi putra-putri Kabupaten Tangerang dari keluarga dengan keterbatasan ekonomi, bekerja sama dengan 26 perguruan tinggi, termasuk pengiriman ke Universitas Al-Azhar Kairo.",
+   "metrics": [
+    {
+     "label": "Penerima 2026",
+     "value": 1075,
+     "unit": "mahasiswa"
+    },
+    {
+     "label": "Penerima 2025",
+     "value": 235,
+     "unit": "mahasiswa"
+    },
+    {
+     "label": "Perguruan tinggi mitra",
+     "value": 26,
+     "unit": "kampus"
+    },
+    {
+     "label": "Ke Al-Azhar Kairo 2026",
+     "value": 29,
+     "unit": "mahasiswa"
+    }
+   ],
+   "budget": 0,
+   "opd": "Pemkab Tangerang",
+   "cover_photo_url": "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-227cfe11-1edf-4845-ae2d-a2ce6fe45041.jpeg",
+   "gallery": [
+    "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-227cfe11-1edf-4845-ae2d-a2ce6fe45041.jpeg"
+   ],
+   "source_url": "https://tangerangkab.go.id/detail-berita/perluas-akses-pendidikan-tinggi-pemkab-tangerang-dan-26-perguruan-tinggi-tandatangani-kerja-sama-beasiswa-tangerang-gemilang",
+   "source_label": "Berita resmi tangerangkab.go.id, 31 Agu 2026",
+   "highlight": true,
+   "sort_order": 1,
+   "verification_status": "tayang",
+   "created_at": "2026-12-10T09:00:00+00:00",
+   "updated_at": "2026-12-10T09:00:00+00:00"
+  },
+  {
+   "id": "resmi-sekolah-swasta-gratis",
+   "name": "Sekolah Swasta Gratis/Setara",
+   "sector_id": "pendidikan",
+   "category": "Pendidikan gratis",
+   "kecamatan_id": "",
+   "year": 2026,
+   "status": "berjalan",
+   "description": "Pembebasan biaya pendidikan di SD dan SMP swasta yang ikut program, dengan evaluasi mutu berkala.",
+   "metrics": [
+    {
+     "label": "SD peserta",
+     "value": 71,
+     "unit": "sekolah"
+    },
+    {
+     "label": "Siswa SD",
+     "value": 9676,
+     "unit": "siswa"
+    },
+    {
+     "label": "SMP peserta",
+     "value": 193,
+     "unit": "sekolah"
+    },
+    {
+     "label": "Siswa SMP",
+     "value": 27886,
+     "unit": "siswa"
+    }
+   ],
+   "budget": 68000000000,
+   "opd": "Dinas Pendidikan",
+   "cover_photo_url": "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-3ae56050-4a3a-4ddd-9eb9-b42b4c9431f0.jpeg",
+   "gallery": [
+    "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-3ae56050-4a3a-4ddd-9eb9-b42b4c9431f0.jpeg"
+   ],
+   "source_url": "https://tangerangkab.go.id/detail-berita/bupati-maesyal-tegaskan-program-sekolah-swasta-gratis-harus-diiringi-peningkatan-mutu-pendidikan",
+   "source_label": "Berita resmi tangerangkab.go.id, 28 Sep 2026",
+   "highlight": true,
+   "sort_order": 2,
+   "verification_status": "tayang",
+   "created_at": "2026-12-10T09:00:00+00:00",
+   "updated_at": "2026-12-10T09:00:00+00:00"
+  },
+  {
+   "id": "resmi-cek-kesehatan-gratis",
+   "name": "Cek Kesehatan Gratis (CKG)",
+   "sector_id": "kesehatan",
+   "category": "Layanan kesehatan",
+   "kecamatan_id": "",
+   "year": 2026,
+   "status": "berjalan",
+   "description": "Pemeriksaan kesehatan gratis keliling desa dan kecamatan; jumlah peserta tertinggi secara nasional menurut apresiasi Menteri Kesehatan.",
+   "metrics": [
+    {
+     "label": "Pemeriksaan s.d. 4 Des 2026",
+     "value": 2200000,
+     "unit": "pemeriksaan"
+    }
+   ],
+   "budget": 0,
+   "opd": "Dinas Kesehatan",
+   "cover_photo_url": "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-5a629e63-33fc-4a3f-afdb-27d93d930fda.jpeg",
+   "gallery": [
+    "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-5a629e63-33fc-4a3f-afdb-27d93d930fda.jpeg"
+   ],
+   "source_url": "https://tangerangkab.go.id/detail-berita/pantau-langsung-pelaksanaan-ckg-di-sindang-jaya-bupati-maesyal-rasyid-capaian-kabupaten-tangerang-hampir-22-juta",
+   "source_label": "Berita resmi tangerangkab.go.id, 4 Des 2026",
+   "highlight": true,
+   "sort_order": 3,
+   "verification_status": "tayang",
+   "created_at": "2026-12-10T09:00:00+00:00",
+   "updated_at": "2026-12-10T09:00:00+00:00"
+  },
+  {
+   "id": "resmi-perbaikan-jalan-341m",
+   "name": "Perbaikan Jalan Rusak 2026",
+   "sector_id": "infrastruktur",
+   "category": "Infrastruktur",
+   "kecamatan_id": "",
+   "year": 2026,
+   "status": "berjalan",
+   "description": "Anggaran perbaikan jalan rusak se-kabupaten, dimulai April 2026 (lebih cepat dari tahun lalu yang dimulai Juli), termasuk rekonstruksi beton ruas-ruas prioritas.",
+   "metrics": [
+    {
+     "label": "Anggaran",
+     "value": 341,
+     "unit": "miliar Rp"
+    }
+   ],
+   "budget": 341000000000,
+   "opd": "Dinas Bina Marga dan Sumber Daya Air",
+   "cover_photo_url": "",
+   "gallery": [],
+   "source_url": "https://www.liputan6.com/news/read/6294479/bupati-tangerang-ungkap-rp-341-miliar-digelontorkan-untuk-perbaiki-hal-ini",
+   "source_label": "Liputan6, 9 Mar 2026",
+   "highlight": true,
+   "sort_order": 4,
+   "verification_status": "tayang",
+   "created_at": "2026-12-10T09:00:00+00:00",
+   "updated_at": "2026-12-10T09:00:00+00:00"
+  },
+  {
+   "id": "resmi-aspontren-sanitren",
+   "name": "Asrama & Sanitasi Pondok Pesantren",
+   "sector_id": "sosial",
+   "category": "Sarana pesantren",
+   "kecamatan_id": "",
+   "year": 2026,
+   "status": "berjalan",
+   "description": "Bantuan pembangunan asrama (Aspontren) dan sanitasi (Sanitren) pondok pesantren, ditargetkan tuntas untuk 1.100 penerima dalam tiga tahun.",
+   "metrics": [
+    {
+     "label": "Penerima 2026",
+     "value": 150,
+     "unit": "pesantren"
+    },
+    {
+     "label": "Penerima 2025",
+     "value": 75,
+     "unit": "pesantren"
+    },
+    {
+     "label": "Target 3 tahun",
+     "value": 1100,
+     "unit": "penerima"
+    }
+   ],
+   "budget": 0,
+   "opd": "",
+   "cover_photo_url": "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-b8db3d03-0bbf-4b07-b11c-24f653fcc740.jpeg",
+   "gallery": [
+    "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-b8db3d03-0bbf-4b07-b11c-24f653fcc740.jpeg"
+   ],
+   "source_url": "https://tangerangkab.go.id/detail-berita/bupati-tangerang-tegaskan-komitmen-pemkab-tangerang-tuntaskan-program-aspontren-dan-sanitren-3-tahun-ke-depan",
+   "source_label": "Berita resmi tangerangkab.go.id, 8 Sep 2026",
+   "highlight": true,
+   "sort_order": 5,
+   "verification_status": "tayang",
+   "created_at": "2026-12-10T09:00:00+00:00",
+   "updated_at": "2026-12-10T09:00:00+00:00"
+  },
+  {
+   "id": "resmi-koperasi-merah-putih",
+   "name": "Koperasi Desa/Kelurahan Merah Putih",
+   "sector_id": "ekonomi",
+   "category": "Koperasi",
+   "kecamatan_id": "",
+   "year": 2026,
+   "status": "berjalan",
+   "description": "Pembentukan dan operasional KDKMP di seluruh desa/kelurahan, didukung CSR dunia usaha.",
+   "metrics": [
+    {
+     "label": "KDKMP beroperasi penuh",
+     "value": 250,
+     "unit": "dari 274"
+    },
+    {
+     "label": "Dukungan CSR",
+     "value": 27.4,
+     "unit": "miliar Rp"
+    }
+   ],
+   "budget": 0,
+   "opd": "Dinas Koperasi dan Usaha Mikro",
+   "cover_photo_url": "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-3376b38b-95e4-4c9e-b803-5ec7d7b0f259.jpeg",
+   "gallery": [
+    "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-3376b38b-95e4-4c9e-b803-5ec7d7b0f259.jpeg"
+   ],
+   "source_url": "https://tangerangkab.go.id/detail-berita/optimalkan-ekonomi-desa-bupati-tangerang-hadiri-peresmian-serentak-koperasi-desakelurahan-merah-putih-oleh-presiden-ri",
+   "source_label": "Berita resmi tangerangkab.go.id, 16 Mei 2026",
+   "highlight": true,
+   "sort_order": 6,
+   "verification_status": "tayang",
+   "created_at": "2026-12-10T09:00:00+00:00",
+   "updated_at": "2026-12-10T09:00:00+00:00"
+  },
+  {
+   "id": "resmi-updb-kredit-4persen",
+   "name": "Kredit UMKM Bunga 4% (UPDB)",
+   "sector_id": "ekonomi",
+   "category": "Permodalan UMKM",
+   "kecamatan_id": "",
+   "year": 2026,
+   "status": "berjalan",
+   "description": "Dana bergulir milik daerah untuk modal usaha mikro dengan bunga 4 persen; diapresiasi Komisi VII DPR RI sebagai contoh untuk daerah lain.",
+   "metrics": [
+    {
+     "label": "Bunga pinjaman",
+     "value": 4,
+     "unit": "persen"
+    }
+   ],
+   "budget": 0,
+   "opd": "Dinas Koperasi dan Usaha Mikro",
+   "cover_photo_url": "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-1df8ba97-67e6-4b28-b939-6248404478a6.jpeg",
+   "gallery": [
+    "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-1df8ba97-67e6-4b28-b939-6248404478a6.jpeg"
+   ],
+   "source_url": "https://tangerangkab.go.id/detail-berita/ketua-komisi-vii-dpr-ri-apresiasi-updb-kabupaten-tangerang-atas-program-kredit-umkm-bunga-4-persen-dan-layak-jadi-program-nasional",
+   "source_label": "Berita resmi tangerangkab.go.id, 20 Nov 2026",
+   "highlight": true,
+   "sort_order": 7,
+   "verification_status": "tayang",
+   "created_at": "2026-12-10T09:00:00+00:00",
+   "updated_at": "2026-12-10T09:00:00+00:00"
+  },
+  {
+   "id": "resmi-warteksi",
+   "name": "WARTEKSI Gemilang — Sembako Bersubsidi",
+   "sector_id": "ekonomi",
+   "category": "Pengendalian inflasi",
+   "kecamatan_id": "",
+   "year": 2026,
+   "status": "berjalan",
+   "description": "Warung Tekan Inflasi yang menjual delapan komoditas pangan di bawah harga pasar; tahap ke-4 tahun 2026 digelar 24–26 November di Kelapa Dua dan Cisauk.",
+   "metrics": [
+    {
+     "label": "Tahap pelaksanaan 2026",
+     "value": 4,
+     "unit": "tahap"
+    },
+    {
+     "label": "Komoditas",
+     "value": 8,
+     "unit": "jenis"
+    }
+   ],
+   "budget": 0,
+   "opd": "",
+   "cover_photo_url": "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-45819683-55df-4e09-a6eb-8a5440a21cef.jpeg",
+   "gallery": [
+    "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-45819683-55df-4e09-a6eb-8a5440a21cef.jpeg"
+   ],
+   "source_url": "https://tangerangkab.go.id/detail-berita/bupati-tangerang-buka-warteksi-gemilang-tahap-ke-4-sediakan-delapan-komoditas-pangan-dengan-harga-subsidi",
+   "source_label": "Berita resmi tangerangkab.go.id, 24 Nov 2026",
+   "highlight": true,
+   "sort_order": 8,
+   "verification_status": "tayang",
+   "created_at": "2026-12-10T09:00:00+00:00",
+   "updated_at": "2026-12-10T09:00:00+00:00"
+  },
+  {
+   "id": "resmi-bantuan-yatim-janda",
+   "name": "Bantuan Yatim, Janda Pelaku Usaha & Lansia",
+   "sector_id": "sosial",
+   "category": "Bantuan sosial",
+   "kecamatan_id": "",
+   "year": 2026,
+   "status": "berjalan",
+   "description": "Bantuan sosial tunai (Rp1 juta) untuk 500 penerima dan bantuan Usaha Ekonomi Produktif (Rp5 juta) untuk 430 penerima, ditambah bantuan 1.200 lansia.",
+   "metrics": [
+    {
+     "label": "Penerima BST",
+     "value": 500,
+     "unit": "orang"
+    },
+    {
+     "label": "Penerima UEP",
+     "value": 430,
+     "unit": "orang"
+    },
+    {
+     "label": "Lansia",
+     "value": 1200,
+     "unit": "orang"
+    }
+   ],
+   "budget": 3850000000,
+   "opd": "Dinas Sosial",
+   "cover_photo_url": "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-4cdb80a4-151b-4417-bd88-0b2e3a337fd8.jpeg",
+   "gallery": [
+    "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-4cdb80a4-151b-4417-bd88-0b2e3a337fd8.jpeg"
+   ],
+   "source_url": "https://tangerangkab.go.id/detail-berita/rp265-miliar-digelontorkan-pemkab-tangerang-bupati-tangerang-perkuat-bantuan-untuk-yatim-dan-janda-pelaku-usaha",
+   "source_label": "Berita resmi tangerangkab.go.id, 9 Sep 2026",
+   "highlight": true,
+   "sort_order": 9,
+   "verification_status": "tayang",
+   "created_at": "2026-12-10T09:00:00+00:00",
+   "updated_at": "2026-12-10T09:00:00+00:00"
+  },
+  {
+   "id": "resmi-pelatihan-kerja",
+   "name": "Pelatihan Kerja Berbasis Kompetensi Gratis",
+   "sector_id": "ekonomi",
+   "category": "Ketenagakerjaan",
+   "kecamatan_id": "",
+   "year": 2026,
+   "status": "berjalan",
+   "description": "Pelatihan gratis di BLK Jayanti dan BLK Kosambi serta pembentukan Wirausaha Baru (WUB) untuk menekan pengangguran.",
+   "metrics": [
+    {
+     "label": "Target peserta 2026",
+     "value": 1700,
+     "unit": "orang"
+    },
+    {
+     "label": "Wirausaha baru",
+     "value": 608,
+     "unit": "orang"
+    }
+   ],
+   "budget": 0,
+   "opd": "Dinas Tenaga Kerja",
+   "cover_photo_url": "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-43b592ac-c8ec-4543-923b-3c8d303e30e7.jpeg",
+   "gallery": [
+    "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-43b592ac-c8ec-4543-923b-3c8d303e30e7.jpeg"
+   ],
+   "source_url": "https://tangerangkab.go.id/detail-berita/pemkab-tangerang-buka-pelatihan-kerja-berbasis-kompetensi-gratis-tahun-2026-siapkan-sdm-unggul-dan-siap-kerja",
+   "source_label": "Berita resmi tangerangkab.go.id, 17 Agu 2026",
+   "highlight": true,
+   "sort_order": 10,
+   "verification_status": "tayang",
+   "created_at": "2026-12-10T09:00:00+00:00",
+   "updated_at": "2026-12-10T09:00:00+00:00"
+  },
+  {
+   "id": "resmi-bantuan-ternak-cppd",
+   "name": "Bantuan Ternak & Cadangan Pangan untuk Petani",
+   "sector_id": "pangan",
+   "category": "Ketahanan pangan",
+   "kecamatan_id": "",
+   "year": 2026,
+   "status": "berjalan",
+   "description": "Bantuan ternak dan sarana peternakan usulan Musrenbang, serta 10 ton beras CPPD untuk petani terdampak kekeringan.",
+   "metrics": [
+    {
+     "label": "Kelompok penerima ternak",
+     "value": 21,
+     "unit": "kelompok"
+    },
+    {
+     "label": "Desa",
+     "value": 19,
+     "unit": "desa"
+    },
+    {
+     "label": "Petani penerima beras",
+     "value": 1000,
+     "unit": "orang"
+    }
+   ],
+   "budget": 0,
+   "opd": "Dinas Pertanian dan Ketahanan Pangan",
+   "cover_photo_url": "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-e8560273-45e7-4cb0-8f8d-93403918a556.jpeg",
+   "gallery": [
+    "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-e8560273-45e7-4cb0-8f8d-93403918a556.jpeg"
+   ],
+   "source_url": "https://tangerangkab.go.id/detail-berita/bupati-tangerang-salurkan-bantuan-ternak-dan-10-ton-beras-untuk-petani-terdampak-kekeringan",
+   "source_label": "Berita resmi tangerangkab.go.id, 3 Des 2026",
+   "highlight": true,
+   "sort_order": 11,
+   "verification_status": "tayang",
+   "created_at": "2026-12-10T09:00:00+00:00",
+   "updated_at": "2026-12-10T09:00:00+00:00"
+  },
+  {
+   "id": "resmi-sekolah-rakyat",
+   "name": "Sekolah Rakyat Terintegrasi 8",
+   "sector_id": "pendidikan",
+   "category": "Pendidikan",
+   "kecamatan_id": "curug",
+   "year": 2026,
+   "status": "berjalan",
+   "description": "Sekolah berasrama bagi anak dari keluarga miskin; 200 pelajar SMP dan SMA dilepas Bupati untuk tahun ajaran 2026/2027.",
+   "metrics": [
+    {
+     "label": "Siswa angkatan 2026/2027",
+     "value": 200,
+     "unit": "pelajar"
+    }
+   ],
+   "budget": 0,
+   "opd": "",
+   "cover_photo_url": "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-b4d155c5-c866-4dc0-a6b6-b268e0b9bdab.jpeg",
+   "gallery": [
+    "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-b4d155c5-c866-4dc0-a6b6-b268e0b9bdab.jpeg"
+   ],
+   "source_url": "https://tangerangkab.go.id/detail-berita/lepas-200-pelajar-calon-siswa-sekolah-rakyat-bupati-maesyal-tekankan-mpls-ramah-anak-dan-penguatan-karakter",
+   "source_label": "Berita resmi tangerangkab.go.id, 13 Agu 2026",
+   "highlight": true,
+   "sort_order": 12,
+   "verification_status": "tayang",
+   "created_at": "2026-12-10T09:00:00+00:00",
+   "updated_at": "2026-12-10T09:00:00+00:00"
+  },
+  {
+   "id": "resmi-mudik-gratis",
+   "name": "Mudik Gratis Lebaran 2026",
+   "sector_id": "layanan",
+   "category": "Layanan publik",
+   "kecamatan_id": "",
+   "year": 2026,
+   "status": "selesai",
+   "description": "Angkutan mudik gratis bekerja sama dengan perusahaan otobus di Kabupaten Tangerang.",
+   "metrics": [
+    {
+     "label": "Peserta",
+     "value": 3000,
+     "unit": "orang"
+    },
+    {
+     "label": "Armada bus",
+     "value": 56,
+     "unit": "unit"
+    },
+    {
+     "label": "Pendaftar",
+     "value": 10000,
+     "unit": "orang"
+    }
+   ],
+   "budget": 0,
+   "opd": "Dinas Perhubungan",
+   "cover_photo_url": "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-19d30c4c-1fa1-44f8-a097-8a9fe642f5c4.jpeg",
+   "gallery": [
+    "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-19d30c4c-1fa1-44f8-a097-8a9fe642f5c4.jpeg"
+   ],
+   "source_url": "https://tangerangkab.go.id/detail-berita/pemkab-tangerang-berangkatkan-3000-lebih-peserta-mudik-gratis",
+   "source_label": "Berita resmi tangerangkab.go.id, 18 Mar 2026",
+   "highlight": true,
+   "sort_order": 13,
+   "verification_status": "tayang",
+   "created_at": "2026-12-10T09:00:00+00:00",
+   "updated_at": "2026-12-10T09:00:00+00:00"
+  },
+  {
+   "id": "resmi-museum-wangsakara",
+   "name": "Pembangunan Museum Raden Aria Wangsakara",
+   "sector_id": "layanan",
+   "category": "Budaya",
+   "kecamatan_id": "",
+   "year": 2026,
+   "status": "berjalan",
+   "description": "Peletakan batu pertama 11 September 2026; museum sejarah dan pusat pendidikan tentang tokoh perjuangan Tangerang.",
+   "metrics": [],
+   "budget": 0,
+   "opd": "",
+   "cover_photo_url": "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-54b84d75-6b27-4119-8ca7-08857ca46ad5.jpeg",
+   "gallery": [
+    "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-54b84d75-6b27-4119-8ca7-08857ca46ad5.jpeg"
+   ],
+   "source_url": "https://tangerangkab.go.id/detail-berita/letakan-batu-pertama-bupati-tangerang-museum-raden-aria-wangsakara-jadi-rumah-sejarah-dan-pendidikan-generasi-muda",
+   "source_label": "Berita resmi tangerangkab.go.id, 11 Sep 2026",
+   "highlight": true,
+   "sort_order": 14,
+   "verification_status": "tayang",
+   "created_at": "2026-12-10T09:00:00+00:00",
+   "updated_at": "2026-12-10T09:00:00+00:00"
+  },
+  {
+   "id": "resmi-revitalisasi-smkn8",
+   "name": "Revitalisasi & Digitalisasi SMKN 8",
+   "sector_id": "pendidikan",
+   "category": "Sarana sekolah",
+   "kecamatan_id": "",
+   "year": 2026,
+   "status": "berjalan",
+   "description": "Bantuan revitalisasi untuk fasilitas praktik Teknik Sepeda Motor, laboratorium IPA, dan tiga toilet, plus Papan Informasi Digital.",
+   "metrics": [
+    {
+     "label": "Alokasi revitalisasi",
+     "value": 1.09,
+     "unit": "miliar Rp"
+    },
+    {
+     "label": "Papan Informasi Digital",
+     "value": 4,
+     "unit": "unit"
+    }
+   ],
+   "budget": 1090000000,
+   "opd": "",
+   "cover_photo_url": "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-1ae5f57d-dcfb-4ce9-ba4f-18250c80f3a9.jpeg",
+   "gallery": [
+    "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-1ae5f57d-dcfb-4ce9-ba4f-18250c80f3a9.jpeg"
+   ],
+   "source_url": "https://tangerangkab.go.id/detail-berita/pemerintah-pusat-tinjau-program-revitalisasi-dan-digitalisasi-pendidikan-di-smkn-8-kabupaten-tangerang",
+   "source_label": "Berita resmi tangerangkab.go.id, 10 Nov 2026",
+   "highlight": true,
+   "sort_order": 15,
+   "verification_status": "tayang",
+   "created_at": "2026-12-10T09:00:00+00:00",
+   "updated_at": "2026-12-10T09:00:00+00:00"
+  }
+ ],
+ "field_updates": [
+  {
+   "id": "resmi-rumah-guru-pppk",
+   "title": "Bupati bangunkan rumah layak huni untuk guru PPPK di Pagedangan",
+   "body": "Ibu Iis, guru SDN Pondok Jengkol yang belum memiliki rumah sendiri, mendapat bantuan pembangunan rumah sederhana yang sehat dan layak.",
+   "photo_url": "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-99a6292a-c3b2-4db0-90fd-0a3adc7a3afa.jpeg",
+   "video_url": "",
+   "sector_id": "sosial",
+   "kecamatan_id": "pagedangan",
+   "date": "2026-12-08",
+   "source_url": "https://tangerangkab.go.id/detail-berita/bupati-tangerang-bangunkan-rumah-untuk-guru-pppk-di-pagedangan",
+   "verification_status": "tayang",
+   "created_at": "2026-12-10T09:00:00+00:00",
+   "updated_at": "2026-12-10T09:00:00+00:00"
+  },
+  {
+   "id": "resmi-sdn-pagenjahan",
+   "title": "SDN Pagenjahan yang terbakar segera dibangun kembali",
+   "body": "Bupati meninjau langsung dan menginstruksikan pembangunan kembali ruang kelas mulai Senin; siswa kelas III dan IV belajar bergiliran sementara.",
+   "photo_url": "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-72cd8edd-563e-43dc-a50d-c2f5621ebe69.jpeg",
+   "video_url": "",
+   "sector_id": "pendidikan",
+   "kecamatan_id": "kronjo",
+   "date": "2026-12-05",
+   "source_url": "https://tangerangkab.go.id/detail-berita/gerak-cepat-tangani-sekolah-terbakar-bupati-maesyal-rasyid-instruksikan-sdn-pagenjahan-dibangun-kembali-mulai-senin",
+   "verification_status": "tayang",
+   "created_at": "2026-12-10T09:00:00+00:00",
+   "updated_at": "2026-12-10T09:00:00+00:00"
+  },
+  {
+   "id": "resmi-drainase-kutabaru",
+   "title": "Normalisasi saluran 1,3 km di Jalan Kutabaru jelang musim hujan",
+   "body": "Sekitar 60 personel gabungan DBMSDA, kecamatan, kelurahan, RT/RW, dibantu alat berat, mengeruk lumpur dan mengangkat sampah saluran.",
+   "photo_url": "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-9c1c12e3-45eb-4202-8739-313a6d5f90f1.jpeg",
+   "video_url": "",
+   "sector_id": "lingkungan",
+   "kecamatan_id": "pasar-kemis",
+   "date": "2026-12-02",
+   "source_url": "https://tangerangkab.go.id/detail-berita/jelang-hari-bakti-pu-dbmsda-dan-kelurahan-kutabaru-normalisasi-saluran-drainase-sepanjang-13-kilometer",
+   "verification_status": "tayang",
+   "created_at": "2026-12-10T09:00:00+00:00",
+   "updated_at": "2026-12-10T09:00:00+00:00"
+  },
+  {
+   "id": "resmi-jembatan-kalibaru",
+   "title": "Peletakan batu pertama duplikasi Jembatan Kalibaru–Tanjung Burung",
+   "body": "Jembatan baru dibangun di samping jembatan lama berusia ±36 tahun yang menjadi titik macet pada jam sibuk.",
+   "photo_url": "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-2d71053f-edb4-4d15-bdf4-130427deafb0.jpeg",
+   "video_url": "",
+   "sector_id": "infrastruktur",
+   "kecamatan_id": "teluknaga",
+   "date": "2026-11-25",
+   "source_url": "https://tangerangkab.go.id/detail-berita/bupati-tangerang-groundbreaking-pembangunan-jembatan-kalibaru-tanjung-burung",
+   "verification_status": "tayang",
+   "created_at": "2026-12-10T09:00:00+00:00",
+   "updated_at": "2026-12-10T09:00:00+00:00"
+  },
+  {
+   "id": "resmi-underpass-bitung",
+   "title": "Underpass Bitung capai progres 70,7 persen",
+   "body": "Menko Infrastruktur dan Pembangunan Kewilayahan bersama Gubernur Banten dan Bupati Tangerang meninjau progres yang berjalan sesuai jadwal.",
+   "photo_url": "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-41facf9d-adeb-4be3-afe3-2f95526ff654.jpeg",
+   "video_url": "",
+   "sector_id": "infrastruktur",
+   "kecamatan_id": "curug",
+   "date": "2026-11-06",
+   "source_url": "https://tangerangkab.go.id/detail-berita/bupati-tangerang-bersama-gubernur-banten-dampjngi-ahy-tinjau-underpass-bitung-progres-capai-707-persen",
+   "verification_status": "tayang",
+   "created_at": "2026-12-10T09:00:00+00:00",
+   "updated_at": "2026-12-10T09:00:00+00:00"
+  },
+  {
+   "id": "resmi-beasiswa-pembekalan",
+   "title": "Pembekalan 627 penerima Beasiswa Tangerang Gemilang",
+   "body": "Sebanyak 593 mahasiswa aktif dan 34 mahasiswa tingkat akhir mengikuti pembekalan di Masjid Agung Al-Amjad, Tigaraksa.",
+   "photo_url": "https://cdn.tangerangkab.go.id/web-terpadu/images/berita-9f288d37-148c-4115-b311-0d22134e5659.jpeg",
+   "video_url": "",
+   "sector_id": "pendidikan",
+   "kecamatan_id": "tigaraksa",
+   "date": "2026-11-19",
+   "source_url": "https://tangerangkab.go.id/detail-berita/pemkab-tangerang-gelar-pembekalan-bagi-627-penerima-beasiswa-tangerang-gemilang-tahun-2026",
+   "verification_status": "tayang",
+   "created_at": "2026-12-10T09:00:00+00:00",
+   "updated_at": "2026-12-10T09:00:00+00:00"
+  }
+ ]
+}

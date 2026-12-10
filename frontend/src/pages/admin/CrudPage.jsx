@@ -21,6 +21,10 @@ const toPayload = (fields, form, kec) => {
       out[f.key] = v === "" || v === null || v === undefined ? (f.empty ?? null) : Number(v);
     }
   });
+  fields.forEach((f) => {
+    if (f.type === "metrics") out[f.key] = (out[f.key] || []).filter((m) => m.label).map((m) => ({ ...m, value: m.value === "" ? null : Number(m.value) }));
+    if (f.type === "stages") out[f.key] = (out[f.key] || []).filter((m) => m.label);
+  });
   if ("kecamatan_name" in out || fields.some((f) => f.key === "kecamatan_id")) {
     const k = kec.find((x) => x.id === out.kecamatan_id);
     if (k) out.kecamatan_name = k.name;
@@ -46,7 +50,7 @@ const FormDialog = ({ open, onClose, fields, initial, onSave, title }) => {
         <DialogHeader><DialogTitle>{title}</DialogTitle></DialogHeader>
         <form onSubmit={submit} className="grid gap-4 sm:grid-cols-2">
           {fields.map((f) => (
-            <div key={f.key} className={f.wide || ["textarea", "image"].includes(f.type) ? "sm:col-span-2" : ""}>
+            <div key={f.key} className={f.wide || ["textarea", "image", "gallery", "metrics", "stages"].includes(f.type) ? "sm:col-span-2" : ""}>
               <Label className="text-xs text-slate-400">{f.label}{f.required && <span className="text-rose-400"> *</span>}</Label>
               <div className="mt-1.5"><FieldInput field={f} value={form[f.key]} onChange={(v) => set(f.key, v)} /></div>
             </div>

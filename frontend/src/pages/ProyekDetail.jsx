@@ -3,11 +3,12 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import { useQuery } from "@tanstack/react-query";
 import { publicAxios, absUrl } from "@/lib/api";
-import { statusById, sectorById, formatIDR, formatDateID } from "@/lib/constants";
+import { statusById, sectorById, formatIDR, formatDateID, photosOf, progressLabel } from "@/lib/constants";
+import Gallery from "@/components/media/Gallery";
 import { Badge } from "@/components/ui/badge";
 import { Progress } from "@/components/ui/progress";
 import { Button } from "@/components/ui/button";
-import { ArrowLeft, MapPin, Calendar, Wallet, Building2, CheckCircle2, Circle } from "lucide-react";
+import { ArrowLeft, MapPin, Calendar, Wallet, Building2, CheckCircle2, Circle, ExternalLink } from "lucide-react";
 
 export default function ProyekDetail() {
   const { id } = useParams();
@@ -43,10 +44,18 @@ export default function ProyekDetail() {
           <span className="inline-flex items-center gap-1.5"><MapPin size={13} /> {p.kecamatan_name || p.kecamatan_id}</span>
           <span className="inline-flex items-center gap-1.5 mono">
             {p.latitude?.toFixed(4)}, {p.longitude?.toFixed(4)}
+            {p.location_approximate && <span className="text-amber-400 text-[10px]">(lokasi perkiraan)</span>}
           </span>
+          {p.year && <span className="mono text-xs text-slate-500">Tahun {p.year}</span>}
         </div>
 
-        <div className="grid gap-6 md:grid-cols-2 mt-6">
+        {photosOf(p).length > 0 && (
+          <section className="mt-6">
+            <Gallery photos={photosOf(p)} title={p.name} />
+          </section>
+        )}
+
+        {(p.before_photo_url || p.after_photo_url) && <div className="grid gap-6 md:grid-cols-2 mt-6">
           <div className="rounded-xl bg-slate-900 border border-slate-800 p-4">
             <div className="text-[10px] uppercase tracking-widest text-slate-500 mono">Sebelum</div>
             {p.before_photo_url ? (
@@ -59,12 +68,12 @@ export default function ProyekDetail() {
               <img src={absUrl(p.after_photo_url)} alt="Sesudah" className="w-full aspect-video object-cover rounded-lg mt-2" />
             ) : <div className="aspect-video bg-slate-800 rounded-lg mt-2 grid place-items-center text-xs text-slate-600">tidak ada foto</div>}
           </div>
-        </div>
+        </div>}
 
         <section className="mt-6 rounded-xl bg-slate-900 border border-slate-800 p-5">
           <div className="flex items-center justify-between text-[11px] mono">
             <span className="text-slate-400 uppercase tracking-widest">Progres</span>
-            <span className="text-slate-100 font-semibold">{p.progress_pct || 0}%</span>
+            <span className="text-slate-100 font-semibold">{progressLabel(p)}</span>
           </div>
           <Progress value={p.progress_pct || 0} className="h-2 mt-2 bg-slate-800" />
           <div className="grid gap-4 sm:grid-cols-3 mt-5 text-sm">
@@ -102,6 +111,12 @@ export default function ProyekDetail() {
             <div className="text-[10px] uppercase tracking-widest text-slate-500 mono mb-2">Deskripsi</div>
             <p className="text-slate-300 leading-relaxed">{p.description}</p>
           </section>
+        )}
+
+        {p.source_url && (
+          <a href={p.source_url} target="_blank" rel="noreferrer" className="mt-6 inline-flex items-center gap-1.5 text-sm text-teal-300 hover:text-teal-200" data-testid="project-source-link">
+            Sumber: {p.source_label || p.source_url} <ExternalLink size={13} />
+          </a>
         )}
 
         <div className="mt-8 flex gap-3">

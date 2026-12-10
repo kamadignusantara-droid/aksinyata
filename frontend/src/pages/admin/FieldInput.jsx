@@ -1,4 +1,6 @@
 import { useState } from "react";
+import { Plus, X, ArrowLeft, ArrowRight, Link2 } from "lucide-react";
+import { Switch } from "@/components/ui/switch";
 import { useQuery } from "@tanstack/react-query";
 import { toast } from "sonner";
 import { Input } from "@/components/ui/input";
@@ -50,6 +52,104 @@ const ImageField = ({ value, onChange, testId }) => {
   );
 };
 
+const uploadFiles = async (api, files) => {
+  const urls = [];
+  for (const file of files) {
+    if (file.size > 4 * 1024 * 1024) { toast.error(`${file.name}: maksimal 4 MB`); continue; }
+    const fd = new FormData();
+    fd.append("file", file);
+    const { data } = await api.post("/admin/upload", fd);
+    urls.push(data.url);
+  }
+  return urls;
+};
+
+// Galeri: unggah banyak foto sekaligus, tempel link foto, atur urutan.
+const GalleryField = ({ value, onChange, testId }) => {
+  const api = useAdminApi();
+  const list = Array.isArray(value) ? value : [];
+  const [busy, setBusy] = useState(false);
+  const [link, setLink] = useState("");
+  const add = async (files) => {
+    if (!files?.length) return;
+    setBusy(true);
+    try {
+      const urls = await uploadFiles(api, [...files]);
+      onChange([...list, ...urls]);
+      if (urls.length) toast.success(`${urls.length} foto terunggah`);
+    } catch (e) { toast.error(errMsg(e)); } finally { setBusy(false); }
+  };
+  const move = (i, d) => {
+    const j = i + d;
+    if (j < 0 || j >= list.length) return;
+    const n = [...list];
+    [n[i], n[j]] = [n[j], n[i]];
+    onChange(n);
+  };
+  return (
+    <div className="rounded-lg border border-slate-800 p-3" data-testid={testId}>
+      <div className="grid grid-cols-3 sm:grid-cols-5 gap-2">
+        {list.map((u, i) => (
+          <div key={u + i} className="relative group">
+            <img src={absUrl(u)} alt="" className="w-full aspect-[4/3] object-cover rounded border border-slate-700" />
+            {i === 0 && <span className="absolute top-1 left-1 text-[9px] px-1 rounded bg-violet-600 text-white">Utama</span>}
+            <div className="absolute inset-x-0 bottom-0 flex justify-between p-1 opacity-0 group-hover:opacity-100 transition-opacity bg-black/60">
+              <button type="button" onClick={() => move(i, -1)} aria-label="geser kiri"><ArrowLeft size={12} /></button>
+              <button type="button" onClick={() => onChange(list.filter((_, k) => k !== i))} className="text-rose-300" aria-label="hapus"><X size={12} /></button>
+              <button type="button" onClick={() => move(i, 1)} aria-label="geser kanan"><ArrowRight size={12} /></button>
+            </div>
+          </div>
+        ))}
+        <label className="aspect-[4/3] rounded border border-dashed border-slate-600 grid place-items-center text-[11px] text-slate-400 cursor-pointer hover:border-teal-400 hover:text-teal-300 text-center px-1">
+          <input type="file" accept="image/*" multiple className="hidden" disabled={busy} onChange={(e) => add(e.target.files)} />
+          {busy ? "Mengunggah..." : <span className="flex flex-col items-center gap-1"><Plus size={16} />Tambah foto</span>}
+        </label>
+      </div>
+      <div className="flex gap-2 mt-2">
+        <Input placeholder="atau tempel link foto (https://...)" value={link} onChange={(e) => setLink(e.target.value)} className="h-8 text-xs bg-slate-900 border-slate-700" />
+        <button type="button" onClick={() => { if (link.startsWith("http")) { onChange([...list, link.trim()]); setLink(""); } }} className="px-2 rounded border border-slate-700 text-xs text-slate-300 flex items-center gap-1"><Link2 size={12} /> Tambah</button>
+      </div>
+      <p className="text-[10px] text-slate-500 mt-1.5">Bisa pilih banyak foto sekaligus (maks. 4 MB per foto). Foto pertama jadi foto utama bila foto sampul kosong.</p>
+    </div>
+  );
+};
+
+// Angka capaian program: daftar label / nilai / satuan.
+const MetricsField = ({ value, onChange, testId }) => {
+  const list = Array.isArray(value) ? value : [];
+  const set = (i, k, v) => onChange(list.map((m, j) => (j === i ? { ...m, [k]: v } : m)));
+  return (
+    <div className="grid gap-2" data-testid={testId}>
+      {list.map((m, i) => (
+        <div key={i} className="grid grid-cols-[1fr_110px_120px_28px] gap-2">
+          <Input placeholder="Label (mis. Penerima 2026)" value={m.label ?? ""} onChange={(e) => set(i, "label", e.target.value)} className="h-9 bg-slate-900 border-slate-700" />
+          <Input placeholder="Nilai" type="number" step="any" value={m.value ?? ""} onChange={(e) => set(i, "value", e.target.value === "" ? "" : Number(e.target.value))} className="h-9 bg-slate-900 border-slate-700" />
+          <Input placeholder="Satuan" value={m.unit ?? ""} onChange={(e) => set(i, "unit", e.target.value)} className="h-9 bg-slate-900 border-slate-700" />
+          <button type="button" onClick={() => onChange(list.filter((_, j) => j !== i))} className="text-rose-300" aria-label="hapus"><X size={14} /></button>
+        </div>
+      ))}
+      <button type="button" onClick={() => onChange([...list, { label: "", value: "", unit: "" }])} className="w-fit text-xs text-teal-300 flex items-center gap-1"><Plus size={12} /> Tambah angka</button>
+    </div>
+  );
+};
+
+// Tahapan proyek: label + selesai/belum.
+const StagesField = ({ value, onChange, testId }) => {
+  const list = Array.isArray(value) ? value : [];
+  return (
+    <div className="grid gap-2" data-testid={testId}>
+      {list.map((s, i) => (
+        <div key={i} className="flex items-center gap-2">
+          <Switch checked={!!s.done} onCheckedChange={(v) => onChange(list.map((x, j) => (j === i ? { ...x, done: v } : x)))} />
+          <Input value={s.label ?? ""} onChange={(e) => onChange(list.map((x, j) => (j === i ? { ...x, label: e.target.value } : x)))} className="h-9 bg-slate-900 border-slate-700" placeholder="Nama tahap" />
+          <button type="button" onClick={() => onChange(list.filter((_, j) => j !== i))} className="text-rose-300" aria-label="hapus"><X size={14} /></button>
+        </div>
+      ))}
+      <button type="button" onClick={() => onChange([...list, { label: "", done: false }])} className="w-fit text-xs text-teal-300 flex items-center gap-1"><Plus size={12} /> Tambah tahap</button>
+    </div>
+  );
+};
+
 export const FieldInput = ({ field, value, onChange }) => {
   const { data: kec = [] } = useKecamatan();
   const testId = `field-${field.key}`;
@@ -67,6 +167,14 @@ export const FieldInput = ({ field, value, onChange }) => {
       return <SelectField value={value} onChange={onChange} testId={testId} options={field.options} />;
     case "image":
       return <ImageField value={value} onChange={onChange} testId={testId} />;
+    case "gallery":
+      return <GalleryField value={value} onChange={onChange} testId={testId} />;
+    case "metrics":
+      return <MetricsField value={value} onChange={onChange} testId={testId} />;
+    case "stages":
+      return <StagesField value={value} onChange={onChange} testId={testId} />;
+    case "switch":
+      return <div className="flex items-center gap-2 h-10"><Switch checked={!!value} onCheckedChange={onChange} data-testid={testId} /><span className="text-xs text-slate-400">{value ? "Ya" : "Tidak"}</span></div>;
     case "number":
       return <Input type="number" step="any" className={cls} value={value ?? ""} onChange={(e) => onChange(e.target.value)} data-testid={testId} />;
     case "date":
@@ -76,4 +184,4 @@ export const FieldInput = ({ field, value, onChange }) => {
   }
 };
 
-export { useKecamatan };
+export { useKecamatan, ImageField, uploadFiles };

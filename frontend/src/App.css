@@ -96,3 +96,11 @@ html, body, #root {
 
 /* Hide the stock splash marker */
 [data-emergent-splash] { display: none !important; }
+
+/* Beri ruang panel "Sedang berjalan" di sisi kanan peta (desktop). */
+@media (min-width: 1024px) {
+  .maplibregl-ctrl-bottom-right { right: 430px !important; }
+}
+@media (max-width: 1023px) {
+  .maplibregl-ctrl-bottom-right { display: none; }
+}

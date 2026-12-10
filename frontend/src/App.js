@@ -11,6 +11,8 @@ import WilayahDetail from "@/pages/WilayahDetail";
 import Proyek from "@/pages/Proyek";
 import ProyekDetail from "@/pages/ProyekDetail";
 import Capaian from "@/pages/Capaian";
+import CapaianKinerja from "@/pages/CapaianKinerja";
+import ProgramDetail from "@/pages/ProgramDetail";
 import KabarLapangan from "@/pages/KabarLapangan";
 import DataLaporan from "@/pages/DataLaporan";
 import Partisipasi from "@/pages/Partisipasi";
@@ -18,7 +20,7 @@ import Tentang from "@/pages/Tentang";
 import AdminLogin from "@/pages/AdminLogin";
 import AdminLayout from "@/pages/admin/AdminLayout";
 import AdminOverview from "@/pages/admin/AdminOverview";
-import { AdminProjects, AdminFieldUpdates, AdminIssues, AdminIndicators } from "@/pages/admin/AdminResources";
+import { AdminProjects, AdminPrograms, AdminFieldUpdates, AdminIssues, AdminIndicators } from "@/pages/admin/AdminResources";
 import AdminFeedback from "@/pages/admin/AdminFeedback";
 import AdminSettings from "@/pages/admin/AdminSettings";
 
@@ -43,6 +45,8 @@ function App() {
           <Route path="/proyek" element={<Proyek />} />
           <Route path="/proyek/:id" element={<ProyekDetail />} />
           <Route path="/capaian" element={<Capaian />} />
+          <Route path="/capaian-kinerja" element={<CapaianKinerja />} />
+          <Route path="/program/:id" element={<ProgramDetail />} />
           <Route path="/kabar-lapangan" element={<KabarLapangan />} />
           <Route path="/data-laporan" element={<DataLaporan />} />
           <Route path="/partisipasi" element={<Partisipasi />} />
@@ -52,6 +56,7 @@ function App() {
             <Route element={<AdminLayout />}>
               <Route index element={<AdminOverview />} />
               <Route path="proyek" element={<AdminProjects />} />
+              <Route path="program" element={<AdminPrograms />} />
               <Route path="kabar" element={<AdminFieldUpdates />} />
               <Route path="isu" element={<AdminIssues />} />
               <Route path="capaian" element={<AdminIndicators />} />

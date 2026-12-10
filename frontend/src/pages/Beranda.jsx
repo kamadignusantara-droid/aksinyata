@@ -7,6 +7,7 @@ import SectorToolbar from "@/components/map/SectorToolbar";
 import KecamatanPanel from "@/components/map/KecamatanPanel";
 import ProjectPopup from "@/components/map/ProjectPopup";
 import Navbar from "@/components/layout/Navbar";
+import BerjalanPanel from "@/components/home/BerjalanPanel";
 import { Command, CommandInput, CommandList, CommandEmpty, CommandGroup, CommandItem } from "@/components/ui/command";
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
 import { Search } from "lucide-react";
@@ -19,9 +20,21 @@ export default function Beranda() {
   const [proj, setProj] = useState({ open: false, project: null });
   const [searchOpen, setSearchOpen] = useState(false);
 
+  const { data: settings } = useQuery({
+    queryKey: ["settings"],
+    queryFn: () => publicAxios.get("/public/settings").then((r) => r.data),
+  });
+  const year = settings?.active_year;
+  const allYears = !!settings?.show_all_years_on_map;
+  const { data: highlights } = useQuery({
+    queryKey: ["public", "highlights", year],
+    queryFn: () => publicAxios.get("/public/highlights", { params: { year } }).then((r) => r.data),
+    enabled: !!settings,
+  });
   const { data: projects = [] } = useQuery({
-    queryKey: ["public", "projects"],
-    queryFn: () => publicAxios.get("/public/projects").then((r) => r.data),
+    queryKey: ["public", "projects", allYears ? "all" : year],
+    queryFn: () => publicAxios.get("/public/projects", { params: allYears ? {} : { year } }).then((r) => r.data),
+    enabled: !!settings,
   });
   const { data: kecamatan = [] } = useQuery({
     queryKey: ["public", "kecamatan"],
@@ -32,8 +45,9 @@ export default function Beranda() {
     queryFn: () => publicAxios.get("/public/issues").then((r) => r.data),
   });
   const { data: stats } = useQuery({
-    queryKey: ["public", "stats"],
-    queryFn: () => publicAxios.get("/public/stats").then((r) => r.data),
+    queryKey: ["public", "stats", allYears ? "all" : year],
+    queryFn: () => publicAxios.get("/public/stats", { params: allYears ? {} : { year } }).then((r) => r.data),
+    enabled: !!settings,
   });
 
   const toggleSector = (id) =>
@@ -55,6 +69,10 @@ export default function Beranda() {
   };
 
   const openProject = (p) => setProj({ open: true, project: p });
+  const focusProject = (p) => {
+    setFocus({ lat: p.latitude, lng: p.longitude, zoom: 14 });
+    setProj({ open: true, project: p });
+  };
 
   const kecOptions = useMemo(() => kecamatan.map((k) => ({ ...k, slug: k.id })), [kecamatan]);
 
@@ -72,7 +90,9 @@ export default function Beranda() {
         tilt={tilt}
       />
 
-      <HudStrip stats={stats} tilt={tilt} setTilt={setTilt} />
+      <HudStrip stats={stats} tilt={tilt} setTilt={setTilt} yearLabel={allYears ? "Semua tahun" : year ? `Tahun ${year}` : ""} />
+
+      <BerjalanPanel data={highlights} settings={settings} onProjectClick={focusProject} />
 
       {/* search kecamatan */}
       <div className="fixed top-[204px] left-3 right-3 lg:left-6 lg:right-auto lg:top-[150px] z-20 lg:w-[300px]">

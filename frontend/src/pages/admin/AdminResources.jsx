@@ -1,6 +1,9 @@
 import { STATUS_LIST, statusById, sectorById, formatDateID } from "@/lib/constants";
 import CrudPage from "./CrudPage";
 import CsvImport from "./CsvImport";
+import { absUrl } from "@/lib/api";
+
+const Thumb = ({ url }) => url ? <img src={absUrl(url)} alt="" className="w-12 h-9 object-cover rounded border border-slate-700" /> : <div className="w-12 h-9 rounded border border-dashed border-slate-700" />;
 
 const STATUS_OPTS = STATUS_LIST.map((s) => ({ id: s.id, label: s.label }));
 const V = { key: "verification_status", label: "Status verifikasi", type: "verification", required: true };
@@ -25,8 +28,15 @@ const PROJECT_FIELDS = [
   { key: "year", label: "Tahun", type: "number" },
   { key: "start_date", label: "Tanggal mulai", type: "date" },
   { key: "target_end_date", label: "Target selesai", type: "date" },
+  { key: "stages", label: "Tahapan pekerjaan (geser = sudah selesai)", type: "stages" },
+  { key: "cover_photo_url", label: "Foto sampul (tampil di beranda & kartu)", type: "image" },
+  { key: "gallery", label: "Galeri foto dokumentasi", type: "gallery" },
   { key: "before_photo_url", label: "Foto sebelum", type: "image" },
   { key: "after_photo_url", label: "Foto sesudah", type: "image" },
+  { key: "source_url", label: "Link sumber berita/dokumen resmi", wide: true },
+  { key: "source_label", label: "Keterangan sumber (mis. Berita resmi, 25 Nov 2026)", wide: true },
+  { key: "highlight", label: "Tampilkan sebagai sorotan di beranda", type: "switch" },
+  { key: "location_approximate", label: "Lokasi masih perkiraan", type: "switch" },
   V,
   { key: "verification_note", label: "Catatan verifikasi OPD", type: "textarea" },
 ];
@@ -36,9 +46,11 @@ export const AdminProjects = () => (
     title="Proyek" singular="proyek" resource="projects" fields={PROJECT_FIELDS}
     subtitle="Kelola proyek pembangunan, foto sebelum/sesudah, dan impor massal via CSV."
     toolbar={<CsvImport />}
-    emptyItem={{ name: "", sector_id: "", kecamatan_id: "", status: "rencana", progress_pct: 0, latitude: "", longitude: "", year: new Date().getFullYear(), stages: [], verification_status: "draft" }}
+    emptyItem={{ name: "", sector_id: "", kecamatan_id: "", status: "rencana", progress_pct: 0, latitude: "", longitude: "", year: new Date().getFullYear(), stages: [], gallery: [], highlight: true, verification_status: "draft" }}
     columns={[
-      { key: "name", label: "Nama", render: (r) => <div className="max-w-xs font-medium">{r.name}</div> },
+      { key: "cover", label: "", render: (r) => <Thumb url={r.cover_photo_url || r.gallery?.[0] || r.after_photo_url || r.before_photo_url} /> },
+      { key: "name", label: "Nama", render: (r) => <div className="max-w-xs font-medium">{r.name}{r.highlight && <span className="ml-1.5 text-[10px] text-amber-300">★</span>}</div> },
+      { key: "year", label: "Tahun", render: (r) => <span className="mono text-xs">{r.year || "-"}</span> },
       { key: "sector_id", label: "Sektor", render: SectorCell },
       { key: "kecamatan_name", label: "Kecamatan" },
       { key: "status", label: "Status", render: StatusCell },
@@ -109,6 +121,40 @@ export const AdminIndicators = () => (
       { key: "label", label: "Indikator", render: (r) => <div className="max-w-xs font-medium">{r.label}</div> },
       { key: "sector_id", label: "Sektor", render: SectorCell },
       { key: "realisasi", label: "Realisasi / Target", render: (r) => <span className="mono">{r.realisasi} / {r.target} {r.unit}</span> },
+    ]}
+  />
+);
+
+const PROGRAM_CATEGORIES = ["Beasiswa", "Pendidikan gratis", "Pendidikan", "Layanan kesehatan", "Bantuan sosial", "Koperasi", "Permodalan UMKM", "Ketenagakerjaan", "Ketahanan pangan", "Pengendalian inflasi", "Infrastruktur", "Sarana pesantren", "Sarana sekolah", "Layanan publik", "Budaya", "Lainnya"].map((c) => ({ id: c, label: c }));
+
+export const AdminPrograms = () => (
+  <CrudPage
+    title="Program Unggulan" singular="program" resource="programs"
+    subtitle="Program non-fisik tahun berjalan: beasiswa, bantuan, layanan gratis, dll. Tampil di beranda sebagai kartu sorotan."
+    emptyItem={{ name: "", sector_id: "", category: "", year: new Date().getFullYear(), status: "berjalan", metrics: [], gallery: [], highlight: true, sort_order: 50, verification_status: "draft" }}
+    fields={[
+      { key: "name", label: "Nama program", required: true, wide: true }, SECTOR,
+      { key: "category", label: "Kategori", type: "select", options: PROGRAM_CATEGORIES },
+      { key: "year", label: "Tahun", type: "number", required: true },
+      { key: "status", label: "Status", type: "select", options: STATUS_OPTS, required: true },
+      { key: "description", label: "Deskripsi singkat (1–2 kalimat)", type: "textarea" },
+      { key: "metrics", label: "Angka capaian (tampil besar di kartu)", type: "metrics" },
+      { key: "budget", label: "Anggaran (Rp)", type: "number", empty: 0 },
+      { key: "opd", label: "OPD penanggung jawab" },
+      { key: "kecamatan_id", label: "Kecamatan (opsional)", type: "kecamatan" },
+      { key: "sort_order", label: "Urutan tampil (kecil = lebih dulu)", type: "number", empty: 50 },
+      { key: "cover_photo_url", label: "Foto sampul", type: "image" },
+      { key: "gallery", label: "Galeri foto", type: "gallery" },
+      { key: "source_url", label: "Link sumber resmi", wide: true },
+      { key: "source_label", label: "Keterangan sumber", wide: true },
+      { key: "highlight", label: "Tampilkan di beranda", type: "switch" }, V,
+    ]}
+    columns={[
+      { key: "cover", label: "", render: (r) => <Thumb url={r.cover_photo_url || r.gallery?.[0]} /> },
+      { key: "name", label: "Program", render: (r) => <div className="max-w-sm font-medium">{r.name}</div> },
+      { key: "category", label: "Kategori", render: (r) => <span className="text-xs text-slate-300">{r.category || "-"}</span> },
+      { key: "year", label: "Tahun", render: (r) => <span className="mono text-xs">{r.year}</span> },
+      { key: "status", label: "Status", render: StatusCell },
     ]}
   />
 );
